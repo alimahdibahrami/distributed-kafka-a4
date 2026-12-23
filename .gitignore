@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+runs/
+*.kubeconfig
+*.pem
+.tools/
+.docker/
+.kube/
+*.zip
+*.key
+*.whl

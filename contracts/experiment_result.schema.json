@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "A4 Kafka official experiment result",
+  "type": "object",
+  "required": [
+    "experiment_id",
+    "run_id",
+    "status",
+    "environment",
+    "assertions",
+    "evidence_paths"
+  ],
+  "properties": {
+    "experiment_id": {
+      "enum": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06"
+      ]
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "PASS_LIVE",
+        "PASS_INTEGRATION",
+        "PASS_UNIT",
+        "PASS_STATIC",
+        "READY_FOR_LIVE",
+        "BLOCKED_ENV",
+        "FAIL",
+        "NOT_STARTED"
+      ]
+    },
+    "environment": {
+      "type": "string"
+    },
+    "started_utc": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ended_utc": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_revision": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "assertions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "status"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "PASS",
+              "FAIL",
+              "NOT_RUN"
+            ]
+          },
+          "expected": {},
+          "observed": {},
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "evidence_paths": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}
