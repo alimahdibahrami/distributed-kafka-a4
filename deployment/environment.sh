@@ -1,1 +1,1 @@
-export A4_IMAGE='ghcr.io/alimahdibahrami/a4-finance@sha256:382920671dba80f637ac801ec2edba2db2624dd23a13aa946afe1dcf0b18dced'
+export A4_IMAGE='docker.io/alimahdibahrami/a4-finance@sha256:104b6d8d3358cec259d84d4a8d4113bf34a418ca9025b33d2c013e36dacd9d3a'

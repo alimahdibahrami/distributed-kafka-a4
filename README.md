@@ -6,11 +6,11 @@ An HTTP producer publishes account-keyed transactions. Two Kafka consumer groups
 
 ## Release
 
-- Application tag `ghcr.io/alimahdibahrami/a4-finance:1.0.1-r1`
-- Immutable Linux amd64 image `ghcr.io/alimahdibahrami/a4-finance@sha256:382920671dba80f637ac801ec2edba2db2624dd23a13aa946afe1dcf0b18dced`
+- Application tag `docker.io/alimahdibahrami/a4-finance:1.0.1-r1`
+- Immutable Linux amd64 image `docker.io/alimahdibahrami/a4-finance@sha256:104b6d8d3358cec259d84d4a8d4113bf34a418ca9025b33d2c013e36dacd9d3a`
 - Infrastructure uses Apache Kafka 4.1.1 and PostgreSQL 16.11 on Minikube.
 - See [deployment metadata](deployment/release.json) and the [pinned manifests](deployment/). All three deployments and both bootstrap jobs use the same application image.
-- The original live runs used a locally loaded image. Registry deployment remains a separate verification step.
+- The original live runs used a locally loaded image. The Docker Hub digest was subsequently verified on the three application deployments in the Bonus profile.
 
 ## Running
 
