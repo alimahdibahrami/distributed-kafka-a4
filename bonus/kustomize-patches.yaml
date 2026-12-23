@@ -1,0 +1,21 @@
+patches:
+  - target:
+      kind: StatefulSet
+      name: kafka
+    patch: |-
+      - op: replace
+        path: /spec/replicas
+        value: 3
+  - target:
+      kind: ConfigMap
+      name: a4-settings
+    patch: |-
+      - op: replace
+        path: /data/KAFKA_CLUSTER_SIZE
+        value: "3"
+      - op: replace
+        path: /data/A4_RF
+        value: "3"
+      - op: replace
+        path: /data/A4_MIN_ISR
+        value: "2"

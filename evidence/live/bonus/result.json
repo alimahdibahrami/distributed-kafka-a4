@@ -1,0 +1,11 @@
+{
+  "ack": 21,
+  "degraded_ack_checked": 8,
+  "ended": "2026-12-23T17:21:55.651884+00:00",
+  "failure_model": "one broker stopped, other brokers retain their own log directories",
+  "readback_after_recovery": 21,
+  "readback_before_recovery": 15,
+  "started": "2026-12-23T17:21:11.086868+00:00",
+  "status": "PASS_LIVE",
+  "unknown": 0
+}

@@ -1,0 +1,10 @@
+  service  |   outcome   | count 
+-----------+-------------+-------
+ analytics | applied     |   136
+ analytics | duplicate   |     4
+ analytics | quarantined |     2
+ fraud     | applied     |   136
+ fraud     | duplicate   |     1
+ fraud     | quarantined |     2
+(6 rows)
+

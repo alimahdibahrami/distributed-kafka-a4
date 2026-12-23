@@ -1,0 +1,86 @@
+{
+  "groups": {
+    "analytics": {
+      "group": "a4-analytics",
+      "members": [
+        {
+          "id": "analytics-9cdd5bdb7-8xh4v-7b51878c-bcf2-49c7-ac2d-6b558b316c9a",
+          "instance": "analytics-9cdd5bdb7-8xh4v",
+          "partitions": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "offsets": {
+        "0": 14,
+        "1": -1001,
+        "2": 6
+      },
+      "state": "STABLE"
+    },
+    "fraud": {
+      "group": "a4-fraud",
+      "members": [
+        {
+          "id": "fraud-8647c454c7-2m2xs-1e2b872f-44a6-42ca-9641-eb8172d625bf",
+          "instance": "fraud-8647c454c7-2m2xs",
+          "partitions": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "offsets": {
+        "0": 14,
+        "1": -1001,
+        "2": 6
+      },
+      "state": "STABLE"
+    }
+  },
+  "partitions": {
+    "0": {
+      "isr": [
+        1,
+        0,
+        2
+      ],
+      "leader": 1,
+      "replicas": [
+        1,
+        2,
+        0
+      ]
+    },
+    "1": {
+      "isr": [
+        0,
+        1,
+        2
+      ],
+      "leader": 0,
+      "replicas": [
+        2,
+        0,
+        1
+      ]
+    },
+    "2": {
+      "isr": [
+        0,
+        1,
+        2
+      ],
+      "leader": 0,
+      "replicas": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "topic": "financial.transactions.v1"
+}

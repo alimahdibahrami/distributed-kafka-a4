@@ -1,0 +1,6 @@
+  service  | processed_count 
+-----------+-----------------
+ analytics |             136
+ fraud     |             136
+(2 rows)
+

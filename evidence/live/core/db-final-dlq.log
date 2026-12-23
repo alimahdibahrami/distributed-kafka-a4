@@ -1,0 +1,8 @@
+  service  |          reason           | count 
+-----------+---------------------------+-------
+ analytics | event_id payload conflict |     1
+ analytics | invalid amount_minor      |     1
+ fraud     | event_id payload conflict |     1
+ fraud     | invalid amount_minor      |     1
+(4 rows)
+

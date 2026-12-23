@@ -1,0 +1,7 @@
+{
+  "old_kafka_2_uid": "cb1eb21c-383a-4d67-975c-26f0ff6f1c37",
+  "new_kafka_2_uid": "7a7bbde3-568b-4b44-a7c3-48f539509f2e",
+  "kafka_2_recreated": true,
+  "other_broker_uids_preserved": true,
+  "all_pvc_preserved": true
+}

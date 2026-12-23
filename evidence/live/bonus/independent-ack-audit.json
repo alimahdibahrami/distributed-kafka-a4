@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "run_id": "bonus-e6ea765524",
+  "attempts": 21,
+  "ack": 21,
+  "unknown": 0,
+  "degraded_ack_checked": 8,
+  "recovered_ack_verified": 21,
+  "missing_acknowledged_records": 0,
+  "isr_transition": [
+    3,
+    2,
+    3
+  ]
+}
