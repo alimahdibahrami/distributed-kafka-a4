@@ -1,0 +1,352 @@
+apiVersion: v1
+data:
+  A4_BOOTSTRAP: kafka:9092
+  A4_GROUP_PREFIX: a4
+  A4_MIN_ISR: "2"
+  A4_PARTITIONS: "3"
+  A4_RF: "3"
+  A4_TOPIC: financial.transactions.v1
+  KAFKA_CLUSTER_SIZE: "3"
+kind: ConfigMap
+metadata:
+  name: a4-settings
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: kafka
+spec:
+  ports:
+  - port: 9092
+  selector:
+    app: kafka
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: kafka-peer
+spec:
+  clusterIP: None
+  ports:
+  - port: 9092
+  publishNotReadyAddresses: true
+  selector:
+    app: kafka
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: postgres
+spec:
+  ports:
+  - port: 5432
+  selector:
+    app: postgres
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: producer
+spec:
+  ports:
+  - port: 8080
+  selector:
+    app: producer
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: analytics
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: analytics
+  template:
+    metadata:
+      labels:
+        app: analytics
+    spec:
+      automountServiceAccountToken: false
+      containers:
+      - args:
+        - analytics
+        env:
+        - name: A4_DATABASE_URL
+          valueFrom:
+            secretKeyRef:
+              key: dsn
+              name: a4-db
+        envFrom:
+        - configMapRef:
+            name: a4-settings
+        image: ghcr.io/alimahdibahrami/a4-finance@sha256:382920671dba80f637ac801ec2edba2db2624dd23a13aa946afe1dcf0b18dced
+        imagePullPolicy: IfNotPresent
+        livenessProbe:
+          failureThreshold: 5
+          httpGet:
+            path: /live
+            port: 8080
+          periodSeconds: 3
+        name: analytics
+        ports:
+        - containerPort: 8080
+        readinessProbe:
+          failureThreshold: 5
+          httpGet:
+            path: /ready
+            port: 8080
+          periodSeconds: 3
+        resources:
+          limits:
+            memory: 160Mi
+          requests:
+            cpu: 40m
+            memory: 48Mi
+        securityContext:
+          allowPrivilegeEscalation: false
+          capabilities:
+            drop:
+            - ALL
+          runAsNonRoot: true
+      terminationGracePeriodSeconds: 30
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: fraud
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: fraud
+  template:
+    metadata:
+      labels:
+        app: fraud
+    spec:
+      automountServiceAccountToken: false
+      containers:
+      - args:
+        - fraud
+        env:
+        - name: A4_DATABASE_URL
+          valueFrom:
+            secretKeyRef:
+              key: dsn
+              name: a4-db
+        envFrom:
+        - configMapRef:
+            name: a4-settings
+        image: ghcr.io/alimahdibahrami/a4-finance@sha256:382920671dba80f637ac801ec2edba2db2624dd23a13aa946afe1dcf0b18dced
+        imagePullPolicy: IfNotPresent
+        livenessProbe:
+          failureThreshold: 5
+          httpGet:
+            path: /live
+            port: 8080
+          periodSeconds: 3
+        name: fraud
+        ports:
+        - containerPort: 8080
+        readinessProbe:
+          failureThreshold: 5
+          httpGet:
+            path: /ready
+            port: 8080
+          periodSeconds: 3
+        resources:
+          limits:
+            memory: 160Mi
+          requests:
+            cpu: 40m
+            memory: 48Mi
+        securityContext:
+          allowPrivilegeEscalation: false
+          capabilities:
+            drop:
+            - ALL
+          runAsNonRoot: true
+      terminationGracePeriodSeconds: 30
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: producer
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: producer
+  template:
+    metadata:
+      labels:
+        app: producer
+    spec:
+      automountServiceAccountToken: false
+      containers:
+      - args:
+        - producer
+        env:
+        - name: A4_DATABASE_URL
+          valueFrom:
+            secretKeyRef:
+              key: dsn
+              name: a4-db
+        envFrom:
+        - configMapRef:
+            name: a4-settings
+        image: ghcr.io/alimahdibahrami/a4-finance@sha256:382920671dba80f637ac801ec2edba2db2624dd23a13aa946afe1dcf0b18dced
+        imagePullPolicy: IfNotPresent
+        livenessProbe:
+          failureThreshold: 5
+          httpGet:
+            path: /live
+            port: 8080
+          periodSeconds: 3
+        name: producer
+        ports:
+        - containerPort: 8080
+        readinessProbe:
+          failureThreshold: 5
+          httpGet:
+            path: /ready
+            port: 8080
+          periodSeconds: 3
+        resources:
+          limits:
+            memory: 160Mi
+          requests:
+            cpu: 40m
+            memory: 48Mi
+        securityContext:
+          allowPrivilegeEscalation: false
+          capabilities:
+            drop:
+            - ALL
+          runAsNonRoot: true
+      terminationGracePeriodSeconds: 30
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: kafka
+spec:
+  podManagementPolicy: Parallel
+  replicas: 3
+  selector:
+    matchLabels:
+      app: kafka
+  serviceName: kafka-peer
+  template:
+    metadata:
+      labels:
+        app: kafka
+    spec:
+      containers:
+      - command:
+        - /bin/bash
+        - /etc/a4/kafka-start.sh
+        env:
+        - name: KAFKA_HEAP_OPTS
+          value: -Xms256m -Xmx512m
+        envFrom:
+        - configMapRef:
+            name: a4-settings
+        image: apache/kafka:4.1.1
+        name: kafka
+        ports:
+        - containerPort: 9092
+        - containerPort: 9093
+        readinessProbe:
+          periodSeconds: 3
+          tcpSocket:
+            port: 9092
+        resources:
+          limits:
+            memory: 960Mi
+          requests:
+            cpu: 200m
+            memory: 512Mi
+        volumeMounts:
+        - mountPath: /var/lib/kafka/data
+          name: data
+        - mountPath: /etc/a4
+          name: kafka-start
+          readOnly: true
+      securityContext:
+        fsGroup: 1000
+      volumes:
+      - configMap:
+          name: a4-kafka-start
+        name: kafka-start
+  volumeClaimTemplates:
+  - metadata:
+      name: data
+    spec:
+      accessModes:
+      - ReadWriteOnce
+      resources:
+        requests:
+          storage: 2Gi
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: postgres
+spec:
+  podManagementPolicy: Parallel
+  replicas: 1
+  selector:
+    matchLabels:
+      app: postgres
+  serviceName: postgres
+  template:
+    metadata:
+      labels:
+        app: postgres
+    spec:
+      containers:
+      - env:
+        - name: POSTGRES_DB
+          value: finance
+        - name: POSTGRES_USER
+          value: finance
+        - name: PGDATA
+          value: /var/lib/postgresql/data/pgdata
+        - name: POSTGRES_PASSWORD
+          valueFrom:
+            secretKeyRef:
+              key: password
+              name: a4-db
+        image: postgres:16.11-bookworm
+        name: postgres
+        readinessProbe:
+          exec:
+            command:
+            - pg_isready
+            - -h
+            - 127.0.0.1
+            - -U
+            - finance
+            - -d
+            - finance
+          periodSeconds: 3
+        resources:
+          limits:
+            memory: 512Mi
+          requests:
+            cpu: 100m
+            memory: 128Mi
+        volumeMounts:
+        - mountPath: /var/lib/postgresql/data
+          name: data
+  volumeClaimTemplates:
+  - metadata:
+      name: data
+    spec:
+      accessModes:
+      - ReadWriteOnce
+      resources:
+        requests:
+          storage: 2Gi

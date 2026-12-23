@@ -1,0 +1,1 @@
+export A4_IMAGE='ghcr.io/alimahdibahrami/a4-finance@sha256:382920671dba80f637ac801ec2edba2db2624dd23a13aa946afe1dcf0b18dced'

@@ -1,0 +1,7 @@
+{
+  "image": "ghcr.io/alimahdibahrami/a4-finance:1.0.1-r1",
+  "pinned_image": "ghcr.io/alimahdibahrami/a4-finance@sha256:382920671dba80f637ac801ec2edba2db2624dd23a13aa946afe1dcf0b18dced",
+  "source_sha256": "a9c20f6b057c3e417a5ce719cab471a431ec40342cf796c39a4aae7956cd1e15",
+  "platform": "linux/amd64",
+  "original_live_image": "a4-finance:1.0.1-r1"
+}

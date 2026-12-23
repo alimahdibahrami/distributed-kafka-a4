@@ -1,0 +1,25 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: a4-init-topic
+spec:
+  backoffLimit: 3
+  activeDeadlineSeconds: 150
+  template:
+    spec:
+      automountServiceAccountToken: false
+      restartPolicy: Never
+      containers:
+        - name: bootstrap
+          image: "ghcr.io/alimahdibahrami/a4-finance@sha256:382920671dba80f637ac801ec2edba2db2624dd23a13aa946afe1dcf0b18dced"
+          imagePullPolicy: IfNotPresent
+          args: ["init-topic"]
+          envFrom:
+            - configMapRef:
+                name: a4-settings
+          env:
+            - name: A4_DATABASE_URL
+              valueFrom:
+                secretKeyRef:
+                  name: a4-db
+                  key: dsn
