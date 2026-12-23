@@ -1,0 +1,363 @@
+[
+  {
+    "name": "empty isolated DB cohort",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "three or more Kafka partitions",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "distinct consumer groups",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "all ACK coordinates independently read in Kafka",
+    "status": "PASS",
+    "observed": [
+      [
+        1,
+        84
+      ],
+      [
+        1,
+        85
+      ],
+      [
+        1,
+        86
+      ]
+    ],
+    "expected": [
+      [
+        1,
+        84
+      ],
+      [
+        1,
+        85
+      ],
+      [
+        1,
+        86
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "every Kafka payload equals independently generated sent JSON",
+    "status": "PASS",
+    "observed": [
+      {
+        "account_id": "e03-a9ab66c8b8-one",
+        "amount_minor": 500001,
+        "currency": "IRR",
+        "event_id": "e03-a9ab66c8b8-1",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e03-a9ab66c8b8",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e03-a9ab66c8b8-1"
+      },
+      {
+        "account_id": "e03-a9ab66c8b8-one",
+        "amount_minor": 500001,
+        "currency": "IRR",
+        "event_id": "e03-a9ab66c8b8-1",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e03-a9ab66c8b8",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e03-a9ab66c8b8-1"
+      },
+      {
+        "account_id": "e03-a9ab66c8b8-one",
+        "amount_minor": 500002,
+        "currency": "IRR",
+        "event_id": "e03-a9ab66c8b8-1",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e03-a9ab66c8b8",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e03-a9ab66c8b8-1"
+      }
+    ],
+    "expected": [
+      {
+        "account_id": "e03-a9ab66c8b8-one",
+        "amount_minor": 500001,
+        "currency": "IRR",
+        "event_id": "e03-a9ab66c8b8-1",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e03-a9ab66c8b8",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e03-a9ab66c8b8-1"
+      },
+      {
+        "account_id": "e03-a9ab66c8b8-one",
+        "amount_minor": 500001,
+        "currency": "IRR",
+        "event_id": "e03-a9ab66c8b8-1",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e03-a9ab66c8b8",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e03-a9ab66c8b8-1"
+      },
+      {
+        "account_id": "e03-a9ab66c8b8-one",
+        "amount_minor": 500002,
+        "currency": "IRR",
+        "event_id": "e03-a9ab66c8b8-1",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e03-a9ab66c8b8",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e03-a9ab66c8b8-1"
+      }
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "Kafka keys match account",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "analytics exactly one result per expected event",
+    "status": "PASS",
+    "observed": [
+      "e03-a9ab66c8b8-1"
+    ],
+    "expected": [
+      "e03-a9ab66c8b8-1"
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "analytics offsets cover every ACK coordinate",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "analytics expected result values",
+    "status": "PASS",
+    "observed": [
+      [
+        "e03-a9ab66c8b8-1",
+        -500001
+      ]
+    ],
+    "expected": [
+      [
+        "e03-a9ab66c8b8-1",
+        -500001
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "fraud exactly one result per expected event",
+    "status": "PASS",
+    "observed": [
+      "e03-a9ab66c8b8-1"
+    ],
+    "expected": [
+      "e03-a9ab66c8b8-1"
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "fraud offsets cover every ACK coordinate",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "fraud expected result values",
+    "status": "PASS",
+    "observed": [
+      [
+        "e03-a9ab66c8b8-1",
+        true
+      ]
+    ],
+    "expected": [
+      [
+        "e03-a9ab66c8b8-1",
+        true
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "analytics persisted balance and event counts",
+    "status": "PASS",
+    "observed": {
+      "e03-a9ab66c8b8-one": [
+        -500001,
+        1
+      ]
+    },
+    "expected": {
+      "e03-a9ab66c8b8-one": [
+        -500001,
+        1
+      ]
+    },
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "duplicate acknowledged at distinct source position",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "two durable duplicate attempts",
+    "status": "PASS",
+    "observed": 2,
+    "expected": 2,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "effect snapshot unchanged after duplicate and conflict",
+    "status": "PASS",
+    "observed": [
+      [
+        {
+          "account_id": "e03-a9ab66c8b8-one",
+          "applied_order": 821,
+          "delta_minor": -500001,
+          "event_id": "e03-a9ab66c8b8-1",
+          "flagged": null,
+          "sequence_no": 1,
+          "service": "analytics",
+          "source_offset": 84,
+          "source_partition": 1
+        },
+        {
+          "account_id": "e03-a9ab66c8b8-one",
+          "applied_order": 822,
+          "delta_minor": null,
+          "event_id": "e03-a9ab66c8b8-1",
+          "flagged": true,
+          "sequence_no": 1,
+          "service": "fraud",
+          "source_offset": 84,
+          "source_partition": 1
+        }
+      ],
+      [
+        {
+          "account_id": "e03-a9ab66c8b8-one",
+          "event_count": 1,
+          "net_minor": "-500001"
+        }
+      ]
+    ],
+    "expected": [
+      [
+        {
+          "account_id": "e03-a9ab66c8b8-one",
+          "applied_order": 821,
+          "delta_minor": -500001,
+          "event_id": "e03-a9ab66c8b8-1",
+          "flagged": null,
+          "sequence_no": 1,
+          "service": "analytics",
+          "source_offset": 84,
+          "source_partition": 1
+        },
+        {
+          "account_id": "e03-a9ab66c8b8-one",
+          "applied_order": 822,
+          "delta_minor": null,
+          "event_id": "e03-a9ab66c8b8-1",
+          "flagged": true,
+          "sequence_no": 1,
+          "service": "fraud",
+          "source_offset": 84,
+          "source_partition": 1
+        }
+      ],
+      [
+        {
+          "account_id": "e03-a9ab66c8b8-one",
+          "event_count": 1,
+          "net_minor": "-500001"
+        }
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "both groups quarantine conflicting payload",
+    "status": "PASS",
+    "observed": [
+      "analytics",
+      "fraud"
+    ],
+    "expected": [
+      "analytics",
+      "fraud"
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  }
+]

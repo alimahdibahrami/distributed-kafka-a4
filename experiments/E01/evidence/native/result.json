@@ -1,0 +1,2128 @@
+{
+  "assertions": [
+    {
+      "evidence": [
+        "observations.json"
+      ],
+      "expected": true,
+      "name": "empty isolated DB cohort",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "evidence": [
+        "observations.json"
+      ],
+      "expected": true,
+      "name": "three or more Kafka partitions",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "evidence": [
+        "observations.json"
+      ],
+      "expected": true,
+      "name": "distinct consumer groups",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "evidence": [
+        "observations.json"
+      ],
+      "expected": [
+        [
+          2,
+          45
+        ],
+        [
+          1,
+          48
+        ],
+        [
+          1,
+          49
+        ],
+        [
+          1,
+          50
+        ],
+        [
+          1,
+          51
+        ],
+        [
+          0,
+          41
+        ],
+        [
+          2,
+          46
+        ],
+        [
+          0,
+          42
+        ],
+        [
+          1,
+          52
+        ],
+        [
+          1,
+          53
+        ],
+        [
+          0,
+          43
+        ],
+        [
+          2,
+          47
+        ],
+        [
+          2,
+          48
+        ],
+        [
+          1,
+          54
+        ],
+        [
+          1,
+          55
+        ],
+        [
+          1,
+          56
+        ],
+        [
+          1,
+          57
+        ],
+        [
+          0,
+          44
+        ],
+        [
+          2,
+          49
+        ],
+        [
+          0,
+          45
+        ],
+        [
+          1,
+          58
+        ],
+        [
+          1,
+          59
+        ],
+        [
+          0,
+          46
+        ],
+        [
+          2,
+          50
+        ],
+        [
+          2,
+          51
+        ],
+        [
+          1,
+          60
+        ],
+        [
+          1,
+          61
+        ],
+        [
+          1,
+          62
+        ],
+        [
+          1,
+          63
+        ],
+        [
+          0,
+          47
+        ],
+        [
+          2,
+          52
+        ],
+        [
+          0,
+          48
+        ],
+        [
+          1,
+          64
+        ],
+        [
+          1,
+          65
+        ],
+        [
+          0,
+          49
+        ],
+        [
+          2,
+          53
+        ]
+      ],
+      "name": "all ACK coordinates independently read in Kafka",
+      "observed": [
+        [
+          2,
+          45
+        ],
+        [
+          1,
+          48
+        ],
+        [
+          1,
+          49
+        ],
+        [
+          1,
+          50
+        ],
+        [
+          1,
+          51
+        ],
+        [
+          0,
+          41
+        ],
+        [
+          2,
+          46
+        ],
+        [
+          0,
+          42
+        ],
+        [
+          1,
+          52
+        ],
+        [
+          1,
+          53
+        ],
+        [
+          0,
+          43
+        ],
+        [
+          2,
+          47
+        ],
+        [
+          2,
+          48
+        ],
+        [
+          1,
+          54
+        ],
+        [
+          1,
+          55
+        ],
+        [
+          1,
+          56
+        ],
+        [
+          1,
+          57
+        ],
+        [
+          0,
+          44
+        ],
+        [
+          2,
+          49
+        ],
+        [
+          0,
+          45
+        ],
+        [
+          1,
+          58
+        ],
+        [
+          1,
+          59
+        ],
+        [
+          0,
+          46
+        ],
+        [
+          2,
+          50
+        ],
+        [
+          2,
+          51
+        ],
+        [
+          1,
+          60
+        ],
+        [
+          1,
+          61
+        ],
+        [
+          1,
+          62
+        ],
+        [
+          1,
+          63
+        ],
+        [
+          0,
+          47
+        ],
+        [
+          2,
+          52
+        ],
+        [
+          0,
+          48
+        ],
+        [
+          1,
+          64
+        ],
+        [
+          1,
+          65
+        ],
+        [
+          0,
+          49
+        ],
+        [
+          2,
+          53
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "evidence": [
+        "observations.json"
+      ],
+      "expected": [
+        {
+          "account_id": "e01-b1148903c5-a",
+          "amount_minor": 500001,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-1",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-1"
+        },
+        {
+          "account_id": "e01-b1148903c5-b",
+          "amount_minor": 500002,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-2",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-2"
+        },
+        {
+          "account_id": "e01-b1148903c5-c",
+          "amount_minor": 500003,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-3",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-3"
+        },
+        {
+          "account_id": "e01-b1148903c5-d",
+          "amount_minor": 500004,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-4",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-4"
+        },
+        {
+          "account_id": "e01-b1148903c5-e",
+          "amount_minor": 500005,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-5",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-5"
+        },
+        {
+          "account_id": "e01-b1148903c5-f",
+          "amount_minor": 500006,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-6",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-6"
+        },
+        {
+          "account_id": "e01-b1148903c5-g",
+          "amount_minor": 500007,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-7",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-7"
+        },
+        {
+          "account_id": "e01-b1148903c5-h",
+          "amount_minor": 500008,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-8",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-8"
+        },
+        {
+          "account_id": "e01-b1148903c5-i",
+          "amount_minor": 500009,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-9",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-9"
+        },
+        {
+          "account_id": "e01-b1148903c5-j",
+          "amount_minor": 500010,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-10",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-10"
+        },
+        {
+          "account_id": "e01-b1148903c5-k",
+          "amount_minor": 500011,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-11",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-11"
+        },
+        {
+          "account_id": "e01-b1148903c5-l",
+          "amount_minor": 500012,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-12",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-12"
+        },
+        {
+          "account_id": "e01-b1148903c5-a",
+          "amount_minor": 500013,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-13",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-13"
+        },
+        {
+          "account_id": "e01-b1148903c5-b",
+          "amount_minor": 500014,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-14",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-14"
+        },
+        {
+          "account_id": "e01-b1148903c5-c",
+          "amount_minor": 500015,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-15",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-15"
+        },
+        {
+          "account_id": "e01-b1148903c5-d",
+          "amount_minor": 500016,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-16",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-16"
+        },
+        {
+          "account_id": "e01-b1148903c5-e",
+          "amount_minor": 500017,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-17",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-17"
+        },
+        {
+          "account_id": "e01-b1148903c5-f",
+          "amount_minor": 500018,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-18",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-18"
+        },
+        {
+          "account_id": "e01-b1148903c5-g",
+          "amount_minor": 500019,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-19",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-19"
+        },
+        {
+          "account_id": "e01-b1148903c5-h",
+          "amount_minor": 500020,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-20",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-20"
+        },
+        {
+          "account_id": "e01-b1148903c5-i",
+          "amount_minor": 500021,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-21",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-21"
+        },
+        {
+          "account_id": "e01-b1148903c5-j",
+          "amount_minor": 500022,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-22",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-22"
+        },
+        {
+          "account_id": "e01-b1148903c5-k",
+          "amount_minor": 500023,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-23",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-23"
+        },
+        {
+          "account_id": "e01-b1148903c5-l",
+          "amount_minor": 500024,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-24",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-24"
+        },
+        {
+          "account_id": "e01-b1148903c5-a",
+          "amount_minor": 500025,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-25",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-25"
+        },
+        {
+          "account_id": "e01-b1148903c5-b",
+          "amount_minor": 500026,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-26",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-26"
+        },
+        {
+          "account_id": "e01-b1148903c5-c",
+          "amount_minor": 500027,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-27",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-27"
+        },
+        {
+          "account_id": "e01-b1148903c5-d",
+          "amount_minor": 500028,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-28",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-28"
+        },
+        {
+          "account_id": "e01-b1148903c5-e",
+          "amount_minor": 500029,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-29",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-29"
+        },
+        {
+          "account_id": "e01-b1148903c5-f",
+          "amount_minor": 500030,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-30",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-30"
+        },
+        {
+          "account_id": "e01-b1148903c5-g",
+          "amount_minor": 500031,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-31",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-31"
+        },
+        {
+          "account_id": "e01-b1148903c5-h",
+          "amount_minor": 500032,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-32",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-32"
+        },
+        {
+          "account_id": "e01-b1148903c5-i",
+          "amount_minor": 500033,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-33",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-33"
+        },
+        {
+          "account_id": "e01-b1148903c5-j",
+          "amount_minor": 500034,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-34",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-34"
+        },
+        {
+          "account_id": "e01-b1148903c5-k",
+          "amount_minor": 500035,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-35",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-35"
+        },
+        {
+          "account_id": "e01-b1148903c5-l",
+          "amount_minor": 500036,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-36",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-36"
+        }
+      ],
+      "name": "every Kafka payload equals independently generated sent JSON",
+      "observed": [
+        {
+          "account_id": "e01-b1148903c5-a",
+          "amount_minor": 500001,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-1",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-1"
+        },
+        {
+          "account_id": "e01-b1148903c5-b",
+          "amount_minor": 500002,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-2",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-2"
+        },
+        {
+          "account_id": "e01-b1148903c5-c",
+          "amount_minor": 500003,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-3",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-3"
+        },
+        {
+          "account_id": "e01-b1148903c5-d",
+          "amount_minor": 500004,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-4",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-4"
+        },
+        {
+          "account_id": "e01-b1148903c5-e",
+          "amount_minor": 500005,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-5",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-5"
+        },
+        {
+          "account_id": "e01-b1148903c5-f",
+          "amount_minor": 500006,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-6",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-6"
+        },
+        {
+          "account_id": "e01-b1148903c5-g",
+          "amount_minor": 500007,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-7",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-7"
+        },
+        {
+          "account_id": "e01-b1148903c5-h",
+          "amount_minor": 500008,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-8",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-8"
+        },
+        {
+          "account_id": "e01-b1148903c5-i",
+          "amount_minor": 500009,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-9",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-9"
+        },
+        {
+          "account_id": "e01-b1148903c5-j",
+          "amount_minor": 500010,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-10",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-10"
+        },
+        {
+          "account_id": "e01-b1148903c5-k",
+          "amount_minor": 500011,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-11",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-11"
+        },
+        {
+          "account_id": "e01-b1148903c5-l",
+          "amount_minor": 500012,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-12",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 1,
+          "transaction_id": "tx-e01-b1148903c5-12"
+        },
+        {
+          "account_id": "e01-b1148903c5-a",
+          "amount_minor": 500013,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-13",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-13"
+        },
+        {
+          "account_id": "e01-b1148903c5-b",
+          "amount_minor": 500014,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-14",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-14"
+        },
+        {
+          "account_id": "e01-b1148903c5-c",
+          "amount_minor": 500015,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-15",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-15"
+        },
+        {
+          "account_id": "e01-b1148903c5-d",
+          "amount_minor": 500016,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-16",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-16"
+        },
+        {
+          "account_id": "e01-b1148903c5-e",
+          "amount_minor": 500017,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-17",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-17"
+        },
+        {
+          "account_id": "e01-b1148903c5-f",
+          "amount_minor": 500018,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-18",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-18"
+        },
+        {
+          "account_id": "e01-b1148903c5-g",
+          "amount_minor": 500019,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-19",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-19"
+        },
+        {
+          "account_id": "e01-b1148903c5-h",
+          "amount_minor": 500020,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-20",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-20"
+        },
+        {
+          "account_id": "e01-b1148903c5-i",
+          "amount_minor": 500021,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-21",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-21"
+        },
+        {
+          "account_id": "e01-b1148903c5-j",
+          "amount_minor": 500022,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-22",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-22"
+        },
+        {
+          "account_id": "e01-b1148903c5-k",
+          "amount_minor": 500023,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-23",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-23"
+        },
+        {
+          "account_id": "e01-b1148903c5-l",
+          "amount_minor": 500024,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-24",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 2,
+          "transaction_id": "tx-e01-b1148903c5-24"
+        },
+        {
+          "account_id": "e01-b1148903c5-a",
+          "amount_minor": 500025,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-25",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-25"
+        },
+        {
+          "account_id": "e01-b1148903c5-b",
+          "amount_minor": 500026,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-26",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-26"
+        },
+        {
+          "account_id": "e01-b1148903c5-c",
+          "amount_minor": 500027,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-27",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-27"
+        },
+        {
+          "account_id": "e01-b1148903c5-d",
+          "amount_minor": 500028,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-28",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-28"
+        },
+        {
+          "account_id": "e01-b1148903c5-e",
+          "amount_minor": 500029,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-29",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-29"
+        },
+        {
+          "account_id": "e01-b1148903c5-f",
+          "amount_minor": 500030,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-30",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-30"
+        },
+        {
+          "account_id": "e01-b1148903c5-g",
+          "amount_minor": 500031,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-31",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-31"
+        },
+        {
+          "account_id": "e01-b1148903c5-h",
+          "amount_minor": 500032,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-32",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-32"
+        },
+        {
+          "account_id": "e01-b1148903c5-i",
+          "amount_minor": 500033,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-33",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-33"
+        },
+        {
+          "account_id": "e01-b1148903c5-j",
+          "amount_minor": 500034,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-34",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-34"
+        },
+        {
+          "account_id": "e01-b1148903c5-k",
+          "amount_minor": 500035,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-35",
+          "event_type": "withdrawal",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-35"
+        },
+        {
+          "account_id": "e01-b1148903c5-l",
+          "amount_minor": 500036,
+          "currency": "IRR",
+          "event_id": "e01-b1148903c5-36",
+          "event_type": "deposit",
+          "occurred_at": "2026-12-10T00:00:00Z",
+          "run_id": "e01-b1148903c5",
+          "schema_version": 1,
+          "sequence_no": 3,
+          "transaction_id": "tx-e01-b1148903c5-36"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "evidence": [
+        "observations.json"
+      ],
+      "expected": true,
+      "name": "Kafka keys match account",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "evidence": [
+        "observations.json"
+      ],
+      "expected": [
+        "e01-b1148903c5-1",
+        "e01-b1148903c5-10",
+        "e01-b1148903c5-11",
+        "e01-b1148903c5-12",
+        "e01-b1148903c5-13",
+        "e01-b1148903c5-14",
+        "e01-b1148903c5-15",
+        "e01-b1148903c5-16",
+        "e01-b1148903c5-17",
+        "e01-b1148903c5-18",
+        "e01-b1148903c5-19",
+        "e01-b1148903c5-2",
+        "e01-b1148903c5-20",
+        "e01-b1148903c5-21",
+        "e01-b1148903c5-22",
+        "e01-b1148903c5-23",
+        "e01-b1148903c5-24",
+        "e01-b1148903c5-25",
+        "e01-b1148903c5-26",
+        "e01-b1148903c5-27",
+        "e01-b1148903c5-28",
+        "e01-b1148903c5-29",
+        "e01-b1148903c5-3",
+        "e01-b1148903c5-30",
+        "e01-b1148903c5-31",
+        "e01-b1148903c5-32",
+        "e01-b1148903c5-33",
+        "e01-b1148903c5-34",
+        "e01-b1148903c5-35",
+        "e01-b1148903c5-36",
+        "e01-b1148903c5-4",
+        "e01-b1148903c5-5",
+        "e01-b1148903c5-6",
+        "e01-b1148903c5-7",
+        "e01-b1148903c5-8",
+        "e01-b1148903c5-9"
+      ],
+      "name": "analytics exactly one result per expected event",
+      "observed": [
+        "e01-b1148903c5-1",
+        "e01-b1148903c5-10",
+        "e01-b1148903c5-11",
+        "e01-b1148903c5-12",
+        "e01-b1148903c5-13",
+        "e01-b1148903c5-14",
+        "e01-b1148903c5-15",
+        "e01-b1148903c5-16",
+        "e01-b1148903c5-17",
+        "e01-b1148903c5-18",
+        "e01-b1148903c5-19",
+        "e01-b1148903c5-2",
+        "e01-b1148903c5-20",
+        "e01-b1148903c5-21",
+        "e01-b1148903c5-22",
+        "e01-b1148903c5-23",
+        "e01-b1148903c5-24",
+        "e01-b1148903c5-25",
+        "e01-b1148903c5-26",
+        "e01-b1148903c5-27",
+        "e01-b1148903c5-28",
+        "e01-b1148903c5-29",
+        "e01-b1148903c5-3",
+        "e01-b1148903c5-30",
+        "e01-b1148903c5-31",
+        "e01-b1148903c5-32",
+        "e01-b1148903c5-33",
+        "e01-b1148903c5-34",
+        "e01-b1148903c5-35",
+        "e01-b1148903c5-36",
+        "e01-b1148903c5-4",
+        "e01-b1148903c5-5",
+        "e01-b1148903c5-6",
+        "e01-b1148903c5-7",
+        "e01-b1148903c5-8",
+        "e01-b1148903c5-9"
+      ],
+      "status": "PASS"
+    },
+    {
+      "evidence": [
+        "observations.json"
+      ],
+      "expected": true,
+      "name": "analytics offsets cover every ACK coordinate",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "evidence": [
+        "observations.json"
+      ],
+      "expected": [
+        [
+          "e01-b1148903c5-1",
+          -500001
+        ],
+        [
+          "e01-b1148903c5-10",
+          500010
+        ],
+        [
+          "e01-b1148903c5-11",
+          -500011
+        ],
+        [
+          "e01-b1148903c5-12",
+          500012
+        ],
+        [
+          "e01-b1148903c5-13",
+          -500013
+        ],
+        [
+          "e01-b1148903c5-14",
+          500014
+        ],
+        [
+          "e01-b1148903c5-15",
+          -500015
+        ],
+        [
+          "e01-b1148903c5-16",
+          500016
+        ],
+        [
+          "e01-b1148903c5-17",
+          -500017
+        ],
+        [
+          "e01-b1148903c5-18",
+          500018
+        ],
+        [
+          "e01-b1148903c5-19",
+          -500019
+        ],
+        [
+          "e01-b1148903c5-2",
+          500002
+        ],
+        [
+          "e01-b1148903c5-20",
+          500020
+        ],
+        [
+          "e01-b1148903c5-21",
+          -500021
+        ],
+        [
+          "e01-b1148903c5-22",
+          500022
+        ],
+        [
+          "e01-b1148903c5-23",
+          -500023
+        ],
+        [
+          "e01-b1148903c5-24",
+          500024
+        ],
+        [
+          "e01-b1148903c5-25",
+          -500025
+        ],
+        [
+          "e01-b1148903c5-26",
+          500026
+        ],
+        [
+          "e01-b1148903c5-27",
+          -500027
+        ],
+        [
+          "e01-b1148903c5-28",
+          500028
+        ],
+        [
+          "e01-b1148903c5-29",
+          -500029
+        ],
+        [
+          "e01-b1148903c5-3",
+          -500003
+        ],
+        [
+          "e01-b1148903c5-30",
+          500030
+        ],
+        [
+          "e01-b1148903c5-31",
+          -500031
+        ],
+        [
+          "e01-b1148903c5-32",
+          500032
+        ],
+        [
+          "e01-b1148903c5-33",
+          -500033
+        ],
+        [
+          "e01-b1148903c5-34",
+          500034
+        ],
+        [
+          "e01-b1148903c5-35",
+          -500035
+        ],
+        [
+          "e01-b1148903c5-36",
+          500036
+        ],
+        [
+          "e01-b1148903c5-4",
+          500004
+        ],
+        [
+          "e01-b1148903c5-5",
+          -500005
+        ],
+        [
+          "e01-b1148903c5-6",
+          500006
+        ],
+        [
+          "e01-b1148903c5-7",
+          -500007
+        ],
+        [
+          "e01-b1148903c5-8",
+          500008
+        ],
+        [
+          "e01-b1148903c5-9",
+          -500009
+        ]
+      ],
+      "name": "analytics expected result values",
+      "observed": [
+        [
+          "e01-b1148903c5-1",
+          -500001
+        ],
+        [
+          "e01-b1148903c5-10",
+          500010
+        ],
+        [
+          "e01-b1148903c5-11",
+          -500011
+        ],
+        [
+          "e01-b1148903c5-12",
+          500012
+        ],
+        [
+          "e01-b1148903c5-13",
+          -500013
+        ],
+        [
+          "e01-b1148903c5-14",
+          500014
+        ],
+        [
+          "e01-b1148903c5-15",
+          -500015
+        ],
+        [
+          "e01-b1148903c5-16",
+          500016
+        ],
+        [
+          "e01-b1148903c5-17",
+          -500017
+        ],
+        [
+          "e01-b1148903c5-18",
+          500018
+        ],
+        [
+          "e01-b1148903c5-19",
+          -500019
+        ],
+        [
+          "e01-b1148903c5-2",
+          500002
+        ],
+        [
+          "e01-b1148903c5-20",
+          500020
+        ],
+        [
+          "e01-b1148903c5-21",
+          -500021
+        ],
+        [
+          "e01-b1148903c5-22",
+          500022
+        ],
+        [
+          "e01-b1148903c5-23",
+          -500023
+        ],
+        [
+          "e01-b1148903c5-24",
+          500024
+        ],
+        [
+          "e01-b1148903c5-25",
+          -500025
+        ],
+        [
+          "e01-b1148903c5-26",
+          500026
+        ],
+        [
+          "e01-b1148903c5-27",
+          -500027
+        ],
+        [
+          "e01-b1148903c5-28",
+          500028
+        ],
+        [
+          "e01-b1148903c5-29",
+          -500029
+        ],
+        [
+          "e01-b1148903c5-3",
+          -500003
+        ],
+        [
+          "e01-b1148903c5-30",
+          500030
+        ],
+        [
+          "e01-b1148903c5-31",
+          -500031
+        ],
+        [
+          "e01-b1148903c5-32",
+          500032
+        ],
+        [
+          "e01-b1148903c5-33",
+          -500033
+        ],
+        [
+          "e01-b1148903c5-34",
+          500034
+        ],
+        [
+          "e01-b1148903c5-35",
+          -500035
+        ],
+        [
+          "e01-b1148903c5-36",
+          500036
+        ],
+        [
+          "e01-b1148903c5-4",
+          500004
+        ],
+        [
+          "e01-b1148903c5-5",
+          -500005
+        ],
+        [
+          "e01-b1148903c5-6",
+          500006
+        ],
+        [
+          "e01-b1148903c5-7",
+          -500007
+        ],
+        [
+          "e01-b1148903c5-8",
+          500008
+        ],
+        [
+          "e01-b1148903c5-9",
+          -500009
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "evidence": [
+        "observations.json"
+      ],
+      "expected": [
+        "e01-b1148903c5-1",
+        "e01-b1148903c5-10",
+        "e01-b1148903c5-11",
+        "e01-b1148903c5-12",
+        "e01-b1148903c5-13",
+        "e01-b1148903c5-14",
+        "e01-b1148903c5-15",
+        "e01-b1148903c5-16",
+        "e01-b1148903c5-17",
+        "e01-b1148903c5-18",
+        "e01-b1148903c5-19",
+        "e01-b1148903c5-2",
+        "e01-b1148903c5-20",
+        "e01-b1148903c5-21",
+        "e01-b1148903c5-22",
+        "e01-b1148903c5-23",
+        "e01-b1148903c5-24",
+        "e01-b1148903c5-25",
+        "e01-b1148903c5-26",
+        "e01-b1148903c5-27",
+        "e01-b1148903c5-28",
+        "e01-b1148903c5-29",
+        "e01-b1148903c5-3",
+        "e01-b1148903c5-30",
+        "e01-b1148903c5-31",
+        "e01-b1148903c5-32",
+        "e01-b1148903c5-33",
+        "e01-b1148903c5-34",
+        "e01-b1148903c5-35",
+        "e01-b1148903c5-36",
+        "e01-b1148903c5-4",
+        "e01-b1148903c5-5",
+        "e01-b1148903c5-6",
+        "e01-b1148903c5-7",
+        "e01-b1148903c5-8",
+        "e01-b1148903c5-9"
+      ],
+      "name": "fraud exactly one result per expected event",
+      "observed": [
+        "e01-b1148903c5-1",
+        "e01-b1148903c5-10",
+        "e01-b1148903c5-11",
+        "e01-b1148903c5-12",
+        "e01-b1148903c5-13",
+        "e01-b1148903c5-14",
+        "e01-b1148903c5-15",
+        "e01-b1148903c5-16",
+        "e01-b1148903c5-17",
+        "e01-b1148903c5-18",
+        "e01-b1148903c5-19",
+        "e01-b1148903c5-2",
+        "e01-b1148903c5-20",
+        "e01-b1148903c5-21",
+        "e01-b1148903c5-22",
+        "e01-b1148903c5-23",
+        "e01-b1148903c5-24",
+        "e01-b1148903c5-25",
+        "e01-b1148903c5-26",
+        "e01-b1148903c5-27",
+        "e01-b1148903c5-28",
+        "e01-b1148903c5-29",
+        "e01-b1148903c5-3",
+        "e01-b1148903c5-30",
+        "e01-b1148903c5-31",
+        "e01-b1148903c5-32",
+        "e01-b1148903c5-33",
+        "e01-b1148903c5-34",
+        "e01-b1148903c5-35",
+        "e01-b1148903c5-36",
+        "e01-b1148903c5-4",
+        "e01-b1148903c5-5",
+        "e01-b1148903c5-6",
+        "e01-b1148903c5-7",
+        "e01-b1148903c5-8",
+        "e01-b1148903c5-9"
+      ],
+      "status": "PASS"
+    },
+    {
+      "evidence": [
+        "observations.json"
+      ],
+      "expected": true,
+      "name": "fraud offsets cover every ACK coordinate",
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "evidence": [
+        "observations.json"
+      ],
+      "expected": [
+        [
+          "e01-b1148903c5-1",
+          true
+        ],
+        [
+          "e01-b1148903c5-10",
+          false
+        ],
+        [
+          "e01-b1148903c5-11",
+          true
+        ],
+        [
+          "e01-b1148903c5-12",
+          false
+        ],
+        [
+          "e01-b1148903c5-13",
+          true
+        ],
+        [
+          "e01-b1148903c5-14",
+          false
+        ],
+        [
+          "e01-b1148903c5-15",
+          true
+        ],
+        [
+          "e01-b1148903c5-16",
+          false
+        ],
+        [
+          "e01-b1148903c5-17",
+          true
+        ],
+        [
+          "e01-b1148903c5-18",
+          false
+        ],
+        [
+          "e01-b1148903c5-19",
+          true
+        ],
+        [
+          "e01-b1148903c5-2",
+          false
+        ],
+        [
+          "e01-b1148903c5-20",
+          false
+        ],
+        [
+          "e01-b1148903c5-21",
+          true
+        ],
+        [
+          "e01-b1148903c5-22",
+          false
+        ],
+        [
+          "e01-b1148903c5-23",
+          true
+        ],
+        [
+          "e01-b1148903c5-24",
+          false
+        ],
+        [
+          "e01-b1148903c5-25",
+          true
+        ],
+        [
+          "e01-b1148903c5-26",
+          false
+        ],
+        [
+          "e01-b1148903c5-27",
+          true
+        ],
+        [
+          "e01-b1148903c5-28",
+          false
+        ],
+        [
+          "e01-b1148903c5-29",
+          true
+        ],
+        [
+          "e01-b1148903c5-3",
+          true
+        ],
+        [
+          "e01-b1148903c5-30",
+          false
+        ],
+        [
+          "e01-b1148903c5-31",
+          true
+        ],
+        [
+          "e01-b1148903c5-32",
+          false
+        ],
+        [
+          "e01-b1148903c5-33",
+          true
+        ],
+        [
+          "e01-b1148903c5-34",
+          false
+        ],
+        [
+          "e01-b1148903c5-35",
+          true
+        ],
+        [
+          "e01-b1148903c5-36",
+          false
+        ],
+        [
+          "e01-b1148903c5-4",
+          false
+        ],
+        [
+          "e01-b1148903c5-5",
+          true
+        ],
+        [
+          "e01-b1148903c5-6",
+          false
+        ],
+        [
+          "e01-b1148903c5-7",
+          true
+        ],
+        [
+          "e01-b1148903c5-8",
+          false
+        ],
+        [
+          "e01-b1148903c5-9",
+          true
+        ]
+      ],
+      "name": "fraud expected result values",
+      "observed": [
+        [
+          "e01-b1148903c5-1",
+          true
+        ],
+        [
+          "e01-b1148903c5-10",
+          false
+        ],
+        [
+          "e01-b1148903c5-11",
+          true
+        ],
+        [
+          "e01-b1148903c5-12",
+          false
+        ],
+        [
+          "e01-b1148903c5-13",
+          true
+        ],
+        [
+          "e01-b1148903c5-14",
+          false
+        ],
+        [
+          "e01-b1148903c5-15",
+          true
+        ],
+        [
+          "e01-b1148903c5-16",
+          false
+        ],
+        [
+          "e01-b1148903c5-17",
+          true
+        ],
+        [
+          "e01-b1148903c5-18",
+          false
+        ],
+        [
+          "e01-b1148903c5-19",
+          true
+        ],
+        [
+          "e01-b1148903c5-2",
+          false
+        ],
+        [
+          "e01-b1148903c5-20",
+          false
+        ],
+        [
+          "e01-b1148903c5-21",
+          true
+        ],
+        [
+          "e01-b1148903c5-22",
+          false
+        ],
+        [
+          "e01-b1148903c5-23",
+          true
+        ],
+        [
+          "e01-b1148903c5-24",
+          false
+        ],
+        [
+          "e01-b1148903c5-25",
+          true
+        ],
+        [
+          "e01-b1148903c5-26",
+          false
+        ],
+        [
+          "e01-b1148903c5-27",
+          true
+        ],
+        [
+          "e01-b1148903c5-28",
+          false
+        ],
+        [
+          "e01-b1148903c5-29",
+          true
+        ],
+        [
+          "e01-b1148903c5-3",
+          true
+        ],
+        [
+          "e01-b1148903c5-30",
+          false
+        ],
+        [
+          "e01-b1148903c5-31",
+          true
+        ],
+        [
+          "e01-b1148903c5-32",
+          false
+        ],
+        [
+          "e01-b1148903c5-33",
+          true
+        ],
+        [
+          "e01-b1148903c5-34",
+          false
+        ],
+        [
+          "e01-b1148903c5-35",
+          true
+        ],
+        [
+          "e01-b1148903c5-36",
+          false
+        ],
+        [
+          "e01-b1148903c5-4",
+          false
+        ],
+        [
+          "e01-b1148903c5-5",
+          true
+        ],
+        [
+          "e01-b1148903c5-6",
+          false
+        ],
+        [
+          "e01-b1148903c5-7",
+          true
+        ],
+        [
+          "e01-b1148903c5-8",
+          false
+        ],
+        [
+          "e01-b1148903c5-9",
+          true
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "evidence": [
+        "observations.json"
+      ],
+      "expected": {
+        "e01-b1148903c5-a": [
+          -1500039,
+          3
+        ],
+        "e01-b1148903c5-b": [
+          1500042,
+          3
+        ],
+        "e01-b1148903c5-c": [
+          -1500045,
+          3
+        ],
+        "e01-b1148903c5-d": [
+          1500048,
+          3
+        ],
+        "e01-b1148903c5-e": [
+          -1500051,
+          3
+        ],
+        "e01-b1148903c5-f": [
+          1500054,
+          3
+        ],
+        "e01-b1148903c5-g": [
+          -1500057,
+          3
+        ],
+        "e01-b1148903c5-h": [
+          1500060,
+          3
+        ],
+        "e01-b1148903c5-i": [
+          -1500063,
+          3
+        ],
+        "e01-b1148903c5-j": [
+          1500066,
+          3
+        ],
+        "e01-b1148903c5-k": [
+          -1500069,
+          3
+        ],
+        "e01-b1148903c5-l": [
+          1500072,
+          3
+        ]
+      },
+      "name": "analytics persisted balance and event counts",
+      "observed": {
+        "e01-b1148903c5-a": [
+          -1500039,
+          3
+        ],
+        "e01-b1148903c5-b": [
+          1500042,
+          3
+        ],
+        "e01-b1148903c5-c": [
+          -1500045,
+          3
+        ],
+        "e01-b1148903c5-d": [
+          1500048,
+          3
+        ],
+        "e01-b1148903c5-e": [
+          -1500051,
+          3
+        ],
+        "e01-b1148903c5-f": [
+          1500054,
+          3
+        ],
+        "e01-b1148903c5-g": [
+          -1500057,
+          3
+        ],
+        "e01-b1148903c5-h": [
+          1500060,
+          3
+        ],
+        "e01-b1148903c5-i": [
+          -1500063,
+          3
+        ],
+        "e01-b1148903c5-j": [
+          1500066,
+          3
+        ],
+        "e01-b1148903c5-k": [
+          -1500069,
+          3
+        ],
+        "e01-b1148903c5-l": [
+          1500072,
+          3
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "evidence": [
+        "observations.json"
+      ],
+      "expected": true,
+      "name": "parallel application from non-empty simultaneous assignments",
+      "observed": true,
+      "status": "PASS"
+    }
+  ],
+  "ended_utc": "2026-12-09T21:48:03.096130+00:00",
+  "environment": "native Kafka/PostgreSQL processes",
+  "evidence_paths": [
+    "analytics-native-2.log",
+    "analytics-native-3.log",
+    "before.json",
+    "commands.jsonl",
+    "fraud-native-1.log",
+    "observations.json"
+  ],
+  "experiment_id": "E01",
+  "limitations": [],
+  "run_id": "e01-b1148903c5",
+  "source_revision": "4cdc2609a13314e5ca7bab8d1a40919a65536bd84ad4d8772ebb0ea0c5769019",
+  "started_utc": "2026-12-09T21:47:55.308411+00:00",
+  "status": "PASS_INTEGRATION"
+}

@@ -1,0 +1,18 @@
+{
+  "accounts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "l"
+  ],
+  "sequences": 6,
+  "initial_batch": 48
+}

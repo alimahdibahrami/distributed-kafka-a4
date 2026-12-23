@@ -1,0 +1,1153 @@
+[
+  {
+    "name": "empty isolated DB cohort",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "three or more Kafka partitions",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "distinct consumer groups",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "all ACK coordinates independently read in Kafka",
+    "status": "PASS",
+    "observed": [
+      [
+        1,
+        87
+      ],
+      [
+        2,
+        90
+      ],
+      [
+        1,
+        88
+      ],
+      [
+        0,
+        68
+      ],
+      [
+        1,
+        89
+      ],
+      [
+        2,
+        91
+      ],
+      [
+        1,
+        90
+      ],
+      [
+        0,
+        69
+      ],
+      [
+        1,
+        91
+      ],
+      [
+        2,
+        92
+      ],
+      [
+        1,
+        92
+      ],
+      [
+        0,
+        70
+      ]
+    ],
+    "expected": [
+      [
+        1,
+        87
+      ],
+      [
+        2,
+        90
+      ],
+      [
+        1,
+        88
+      ],
+      [
+        0,
+        68
+      ],
+      [
+        1,
+        89
+      ],
+      [
+        2,
+        91
+      ],
+      [
+        1,
+        90
+      ],
+      [
+        0,
+        69
+      ],
+      [
+        1,
+        91
+      ],
+      [
+        2,
+        92
+      ],
+      [
+        1,
+        92
+      ],
+      [
+        0,
+        70
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "every Kafka payload equals independently generated sent JSON",
+    "status": "PASS",
+    "observed": [
+      {
+        "account_id": "e04-972f25f570-a",
+        "amount_minor": 500001,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-1",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e04-972f25f570-1"
+      },
+      {
+        "account_id": "e04-972f25f570-b",
+        "amount_minor": 500002,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-2",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e04-972f25f570-2"
+      },
+      {
+        "account_id": "e04-972f25f570-c",
+        "amount_minor": 500003,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-3",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e04-972f25f570-3"
+      },
+      {
+        "account_id": "e04-972f25f570-d",
+        "amount_minor": 500004,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-4",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e04-972f25f570-4"
+      },
+      {
+        "account_id": "e04-972f25f570-a",
+        "amount_minor": 500005,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-5",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e04-972f25f570-5"
+      },
+      {
+        "account_id": "e04-972f25f570-b",
+        "amount_minor": 500006,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-6",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e04-972f25f570-6"
+      },
+      {
+        "account_id": "e04-972f25f570-c",
+        "amount_minor": 500007,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-7",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e04-972f25f570-7"
+      },
+      {
+        "account_id": "e04-972f25f570-d",
+        "amount_minor": 500008,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-8",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e04-972f25f570-8"
+      },
+      {
+        "account_id": "e04-972f25f570-a",
+        "amount_minor": 500009,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-9",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e04-972f25f570-9"
+      },
+      {
+        "account_id": "e04-972f25f570-b",
+        "amount_minor": 500010,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-10",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e04-972f25f570-10"
+      },
+      {
+        "account_id": "e04-972f25f570-c",
+        "amount_minor": 500011,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-11",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e04-972f25f570-11"
+      },
+      {
+        "account_id": "e04-972f25f570-d",
+        "amount_minor": 500012,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-12",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e04-972f25f570-12"
+      }
+    ],
+    "expected": [
+      {
+        "account_id": "e04-972f25f570-a",
+        "amount_minor": 500001,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-1",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e04-972f25f570-1"
+      },
+      {
+        "account_id": "e04-972f25f570-b",
+        "amount_minor": 500002,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-2",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e04-972f25f570-2"
+      },
+      {
+        "account_id": "e04-972f25f570-c",
+        "amount_minor": 500003,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-3",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e04-972f25f570-3"
+      },
+      {
+        "account_id": "e04-972f25f570-d",
+        "amount_minor": 500004,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-4",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e04-972f25f570-4"
+      },
+      {
+        "account_id": "e04-972f25f570-a",
+        "amount_minor": 500005,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-5",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e04-972f25f570-5"
+      },
+      {
+        "account_id": "e04-972f25f570-b",
+        "amount_minor": 500006,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-6",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e04-972f25f570-6"
+      },
+      {
+        "account_id": "e04-972f25f570-c",
+        "amount_minor": 500007,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-7",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e04-972f25f570-7"
+      },
+      {
+        "account_id": "e04-972f25f570-d",
+        "amount_minor": 500008,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-8",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e04-972f25f570-8"
+      },
+      {
+        "account_id": "e04-972f25f570-a",
+        "amount_minor": 500009,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-9",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e04-972f25f570-9"
+      },
+      {
+        "account_id": "e04-972f25f570-b",
+        "amount_minor": 500010,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-10",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e04-972f25f570-10"
+      },
+      {
+        "account_id": "e04-972f25f570-c",
+        "amount_minor": 500011,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-11",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e04-972f25f570-11"
+      },
+      {
+        "account_id": "e04-972f25f570-d",
+        "amount_minor": 500012,
+        "currency": "IRR",
+        "event_id": "e04-972f25f570-12",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e04-972f25f570",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e04-972f25f570-12"
+      }
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "Kafka keys match account",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "analytics exactly one result per expected event",
+    "status": "PASS",
+    "observed": [
+      "e04-972f25f570-1",
+      "e04-972f25f570-10",
+      "e04-972f25f570-11",
+      "e04-972f25f570-12",
+      "e04-972f25f570-2",
+      "e04-972f25f570-3",
+      "e04-972f25f570-4",
+      "e04-972f25f570-5",
+      "e04-972f25f570-6",
+      "e04-972f25f570-7",
+      "e04-972f25f570-8",
+      "e04-972f25f570-9"
+    ],
+    "expected": [
+      "e04-972f25f570-1",
+      "e04-972f25f570-10",
+      "e04-972f25f570-11",
+      "e04-972f25f570-12",
+      "e04-972f25f570-2",
+      "e04-972f25f570-3",
+      "e04-972f25f570-4",
+      "e04-972f25f570-5",
+      "e04-972f25f570-6",
+      "e04-972f25f570-7",
+      "e04-972f25f570-8",
+      "e04-972f25f570-9"
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "analytics offsets cover every ACK coordinate",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "analytics expected result values",
+    "status": "PASS",
+    "observed": [
+      [
+        "e04-972f25f570-1",
+        -500001
+      ],
+      [
+        "e04-972f25f570-10",
+        500010
+      ],
+      [
+        "e04-972f25f570-11",
+        -500011
+      ],
+      [
+        "e04-972f25f570-12",
+        500012
+      ],
+      [
+        "e04-972f25f570-2",
+        500002
+      ],
+      [
+        "e04-972f25f570-3",
+        -500003
+      ],
+      [
+        "e04-972f25f570-4",
+        500004
+      ],
+      [
+        "e04-972f25f570-5",
+        -500005
+      ],
+      [
+        "e04-972f25f570-6",
+        500006
+      ],
+      [
+        "e04-972f25f570-7",
+        -500007
+      ],
+      [
+        "e04-972f25f570-8",
+        500008
+      ],
+      [
+        "e04-972f25f570-9",
+        -500009
+      ]
+    ],
+    "expected": [
+      [
+        "e04-972f25f570-1",
+        -500001
+      ],
+      [
+        "e04-972f25f570-10",
+        500010
+      ],
+      [
+        "e04-972f25f570-11",
+        -500011
+      ],
+      [
+        "e04-972f25f570-12",
+        500012
+      ],
+      [
+        "e04-972f25f570-2",
+        500002
+      ],
+      [
+        "e04-972f25f570-3",
+        -500003
+      ],
+      [
+        "e04-972f25f570-4",
+        500004
+      ],
+      [
+        "e04-972f25f570-5",
+        -500005
+      ],
+      [
+        "e04-972f25f570-6",
+        500006
+      ],
+      [
+        "e04-972f25f570-7",
+        -500007
+      ],
+      [
+        "e04-972f25f570-8",
+        500008
+      ],
+      [
+        "e04-972f25f570-9",
+        -500009
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "fraud exactly one result per expected event",
+    "status": "PASS",
+    "observed": [
+      "e04-972f25f570-1",
+      "e04-972f25f570-10",
+      "e04-972f25f570-11",
+      "e04-972f25f570-12",
+      "e04-972f25f570-2",
+      "e04-972f25f570-3",
+      "e04-972f25f570-4",
+      "e04-972f25f570-5",
+      "e04-972f25f570-6",
+      "e04-972f25f570-7",
+      "e04-972f25f570-8",
+      "e04-972f25f570-9"
+    ],
+    "expected": [
+      "e04-972f25f570-1",
+      "e04-972f25f570-10",
+      "e04-972f25f570-11",
+      "e04-972f25f570-12",
+      "e04-972f25f570-2",
+      "e04-972f25f570-3",
+      "e04-972f25f570-4",
+      "e04-972f25f570-5",
+      "e04-972f25f570-6",
+      "e04-972f25f570-7",
+      "e04-972f25f570-8",
+      "e04-972f25f570-9"
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "fraud offsets cover every ACK coordinate",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "fraud expected result values",
+    "status": "PASS",
+    "observed": [
+      [
+        "e04-972f25f570-1",
+        true
+      ],
+      [
+        "e04-972f25f570-10",
+        false
+      ],
+      [
+        "e04-972f25f570-11",
+        true
+      ],
+      [
+        "e04-972f25f570-12",
+        false
+      ],
+      [
+        "e04-972f25f570-2",
+        false
+      ],
+      [
+        "e04-972f25f570-3",
+        true
+      ],
+      [
+        "e04-972f25f570-4",
+        false
+      ],
+      [
+        "e04-972f25f570-5",
+        true
+      ],
+      [
+        "e04-972f25f570-6",
+        false
+      ],
+      [
+        "e04-972f25f570-7",
+        true
+      ],
+      [
+        "e04-972f25f570-8",
+        false
+      ],
+      [
+        "e04-972f25f570-9",
+        true
+      ]
+    ],
+    "expected": [
+      [
+        "e04-972f25f570-1",
+        true
+      ],
+      [
+        "e04-972f25f570-10",
+        false
+      ],
+      [
+        "e04-972f25f570-11",
+        true
+      ],
+      [
+        "e04-972f25f570-12",
+        false
+      ],
+      [
+        "e04-972f25f570-2",
+        false
+      ],
+      [
+        "e04-972f25f570-3",
+        true
+      ],
+      [
+        "e04-972f25f570-4",
+        false
+      ],
+      [
+        "e04-972f25f570-5",
+        true
+      ],
+      [
+        "e04-972f25f570-6",
+        false
+      ],
+      [
+        "e04-972f25f570-7",
+        true
+      ],
+      [
+        "e04-972f25f570-8",
+        false
+      ],
+      [
+        "e04-972f25f570-9",
+        true
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "analytics persisted balance and event counts",
+    "status": "PASS",
+    "observed": {
+      "e04-972f25f570-a": [
+        -1500015,
+        3
+      ],
+      "e04-972f25f570-b": [
+        1500018,
+        3
+      ],
+      "e04-972f25f570-c": [
+        -1500021,
+        3
+      ],
+      "e04-972f25f570-d": [
+        1500024,
+        3
+      ]
+    },
+    "expected": {
+      "e04-972f25f570-a": [
+        -1500015,
+        3
+      ],
+      "e04-972f25f570-b": [
+        1500018,
+        3
+      ],
+      "e04-972f25f570-c": [
+        -1500021,
+        3
+      ],
+      "e04-972f25f570-d": [
+        1500024,
+        3
+      ]
+    },
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "e04-972f25f570-a one partition and monotonically increasing offsets",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "e04-972f25f570-a analytics persisted application order",
+    "status": "PASS",
+    "observed": [
+      [
+        1,
+        1,
+        87
+      ],
+      [
+        2,
+        1,
+        89
+      ],
+      [
+        3,
+        1,
+        91
+      ]
+    ],
+    "expected": [
+      [
+        1,
+        1,
+        87
+      ],
+      [
+        2,
+        1,
+        89
+      ],
+      [
+        3,
+        1,
+        91
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "e04-972f25f570-a fraud persisted application order",
+    "status": "PASS",
+    "observed": [
+      [
+        1,
+        1,
+        87
+      ],
+      [
+        2,
+        1,
+        89
+      ],
+      [
+        3,
+        1,
+        91
+      ]
+    ],
+    "expected": [
+      [
+        1,
+        1,
+        87
+      ],
+      [
+        2,
+        1,
+        89
+      ],
+      [
+        3,
+        1,
+        91
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "e04-972f25f570-b one partition and monotonically increasing offsets",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "e04-972f25f570-b analytics persisted application order",
+    "status": "PASS",
+    "observed": [
+      [
+        1,
+        2,
+        90
+      ],
+      [
+        2,
+        2,
+        91
+      ],
+      [
+        3,
+        2,
+        92
+      ]
+    ],
+    "expected": [
+      [
+        1,
+        2,
+        90
+      ],
+      [
+        2,
+        2,
+        91
+      ],
+      [
+        3,
+        2,
+        92
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "e04-972f25f570-b fraud persisted application order",
+    "status": "PASS",
+    "observed": [
+      [
+        1,
+        2,
+        90
+      ],
+      [
+        2,
+        2,
+        91
+      ],
+      [
+        3,
+        2,
+        92
+      ]
+    ],
+    "expected": [
+      [
+        1,
+        2,
+        90
+      ],
+      [
+        2,
+        2,
+        91
+      ],
+      [
+        3,
+        2,
+        92
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "e04-972f25f570-c one partition and monotonically increasing offsets",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "e04-972f25f570-c analytics persisted application order",
+    "status": "PASS",
+    "observed": [
+      [
+        1,
+        1,
+        88
+      ],
+      [
+        2,
+        1,
+        90
+      ],
+      [
+        3,
+        1,
+        92
+      ]
+    ],
+    "expected": [
+      [
+        1,
+        1,
+        88
+      ],
+      [
+        2,
+        1,
+        90
+      ],
+      [
+        3,
+        1,
+        92
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "e04-972f25f570-c fraud persisted application order",
+    "status": "PASS",
+    "observed": [
+      [
+        1,
+        1,
+        88
+      ],
+      [
+        2,
+        1,
+        90
+      ],
+      [
+        3,
+        1,
+        92
+      ]
+    ],
+    "expected": [
+      [
+        1,
+        1,
+        88
+      ],
+      [
+        2,
+        1,
+        90
+      ],
+      [
+        3,
+        1,
+        92
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "e04-972f25f570-d one partition and monotonically increasing offsets",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "e04-972f25f570-d analytics persisted application order",
+    "status": "PASS",
+    "observed": [
+      [
+        1,
+        0,
+        68
+      ],
+      [
+        2,
+        0,
+        69
+      ],
+      [
+        3,
+        0,
+        70
+      ]
+    ],
+    "expected": [
+      [
+        1,
+        0,
+        68
+      ],
+      [
+        2,
+        0,
+        69
+      ],
+      [
+        3,
+        0,
+        70
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "e04-972f25f570-d fraud persisted application order",
+    "status": "PASS",
+    "observed": [
+      [
+        1,
+        0,
+        68
+      ],
+      [
+        2,
+        0,
+        69
+      ],
+      [
+        3,
+        0,
+        70
+      ]
+    ],
+    "expected": [
+      [
+        1,
+        0,
+        68
+      ],
+      [
+        2,
+        0,
+        69
+      ],
+      [
+        3,
+        0,
+        70
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  }
+]

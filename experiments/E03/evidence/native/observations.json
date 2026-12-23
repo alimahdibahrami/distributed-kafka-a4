@@ -1,0 +1,492 @@
+{
+  "after": {
+    "db": {
+      "attempts": [
+        {
+          "attempt_id": 832,
+          "attempted_at": "2026-12-10 01:18:27.341189+03:30",
+          "event_id": "e03-a9ab66c8b8-1",
+          "instance": "analytics-native-2",
+          "outcome": "applied",
+          "retry_count": 0,
+          "service": "analytics",
+          "source_offset": 84,
+          "source_partition": 1
+        },
+        {
+          "attempt_id": 833,
+          "attempted_at": "2026-12-10 01:18:27.341876+03:30",
+          "event_id": "e03-a9ab66c8b8-1",
+          "instance": "fraud-native-1",
+          "outcome": "applied",
+          "retry_count": 0,
+          "service": "fraud",
+          "source_offset": 84,
+          "source_partition": 1
+        },
+        {
+          "attempt_id": 834,
+          "attempted_at": "2026-12-10 01:18:28.403399+03:30",
+          "event_id": "e03-a9ab66c8b8-1",
+          "instance": "analytics-native-2",
+          "outcome": "duplicate",
+          "retry_count": 0,
+          "service": "analytics",
+          "source_offset": 85,
+          "source_partition": 1
+        },
+        {
+          "attempt_id": 835,
+          "attempted_at": "2026-12-10 01:18:28.403745+03:30",
+          "event_id": "e03-a9ab66c8b8-1",
+          "instance": "fraud-native-1",
+          "outcome": "duplicate",
+          "retry_count": 0,
+          "service": "fraud",
+          "source_offset": 85,
+          "source_partition": 1
+        },
+        {
+          "attempt_id": 836,
+          "attempted_at": "2026-12-10 01:18:29.086236+03:30",
+          "event_id": "e03-a9ab66c8b8-1",
+          "instance": "analytics-native-2",
+          "outcome": "quarantined",
+          "retry_count": 0,
+          "service": "analytics",
+          "source_offset": 86,
+          "source_partition": 1
+        },
+        {
+          "attempt_id": 837,
+          "attempted_at": "2026-12-10 01:18:29.086552+03:30",
+          "event_id": "e03-a9ab66c8b8-1",
+          "instance": "fraud-native-1",
+          "outcome": "quarantined",
+          "retry_count": 0,
+          "service": "fraud",
+          "source_offset": 86,
+          "source_partition": 1
+        }
+      ],
+      "dead": [
+        {
+          "event_id": "e03-a9ab66c8b8-1",
+          "failure_id": "394cff293f1480ce3a9823d81d744241cd3d0d85ea8e73c18377c0fca7b9189f",
+          "key_hex": "6530332d613961623636633862382d6f6e65",
+          "payload_hex": "7b226163636f756e745f6964223a226530332d613961623636633862382d6f6e65222c22616d6f756e745f6d696e6f72223a3530303030322c2263757272656e6379223a22495252222c226576656e745f6964223a226530332d613961623636633862382d31222c226576656e745f74797065223a227769746864726177616c222c226f636375727265645f6174223a22323032362d31322d31305430303a30303a30305a222c2272756e5f6964223a226530332d61396162363663386238222c22736368656d615f76657273696f6e223a312c2273657175656e63655f6e6f223a312c227472616e73616374696f6e5f6964223a2274782d6530332d613961623636633862382d31227d",
+          "reason": "event_id payload conflict",
+          "retry_count": 0,
+          "service": "analytics",
+          "source_offset": 86,
+          "source_partition": 1,
+          "source_topic": "financial.transactions.v1"
+        },
+        {
+          "event_id": "e03-a9ab66c8b8-1",
+          "failure_id": "394cff293f1480ce3a9823d81d744241cd3d0d85ea8e73c18377c0fca7b9189f",
+          "key_hex": "6530332d613961623636633862382d6f6e65",
+          "payload_hex": "7b226163636f756e745f6964223a226530332d613961623636633862382d6f6e65222c22616d6f756e745f6d696e6f72223a3530303030322c2263757272656e6379223a22495252222c226576656e745f6964223a226530332d613961623636633862382d31222c226576656e745f74797065223a227769746864726177616c222c226f636375727265645f6174223a22323032362d31322d31305430303a30303a30305a222c2272756e5f6964223a226530332d61396162363663386238222c22736368656d615f76657273696f6e223a312c2273657175656e63655f6e6f223a312c227472616e73616374696f6e5f6964223a2274782d6530332d613961623636633862382d31227d",
+          "reason": "event_id payload conflict",
+          "retry_count": 0,
+          "service": "fraud",
+          "source_offset": 86,
+          "source_partition": 1,
+          "source_topic": "financial.transactions.v1"
+        }
+      ],
+      "results": [
+        {
+          "account_id": "e03-a9ab66c8b8-one",
+          "applied_order": 821,
+          "delta_minor": -500001,
+          "event_id": "e03-a9ab66c8b8-1",
+          "flagged": null,
+          "sequence_no": 1,
+          "service": "analytics",
+          "source_offset": 84,
+          "source_partition": 1
+        },
+        {
+          "account_id": "e03-a9ab66c8b8-one",
+          "applied_order": 822,
+          "delta_minor": null,
+          "event_id": "e03-a9ab66c8b8-1",
+          "flagged": true,
+          "sequence_no": 1,
+          "service": "fraud",
+          "source_offset": 84,
+          "source_partition": 1
+        }
+      ],
+      "totals": [
+        {
+          "account_id": "e03-a9ab66c8b8-one",
+          "event_count": 1,
+          "net_minor": "-500001"
+        }
+      ]
+    },
+    "kafka": {
+      "groups": {
+        "analytics": {
+          "group": "a4-native-1796852870-analytics",
+          "members": [
+            {
+              "id": "analytics-native-2-148110d0-3879-4deb-81e6-bd632bcb1a20",
+              "instance": "analytics-native-2",
+              "partitions": [
+                0,
+                1,
+                2
+              ]
+            }
+          ],
+          "offsets": {
+            "0": 68,
+            "1": 87,
+            "2": 90
+          },
+          "state": "STABLE"
+        },
+        "fraud": {
+          "group": "a4-native-1796852870-fraud",
+          "members": [
+            {
+              "id": "fraud-native-1-f9231c1a-0391-45d3-910a-481862cd4a69",
+              "instance": "fraud-native-1",
+              "partitions": [
+                0,
+                1,
+                2
+              ]
+            }
+          ],
+          "offsets": {
+            "0": 68,
+            "1": 87,
+            "2": 90
+          },
+          "state": "STABLE"
+        }
+      },
+      "partitions": {
+        "0": {
+          "isr": [
+            0
+          ],
+          "leader": 0,
+          "replicas": [
+            0
+          ]
+        },
+        "1": {
+          "isr": [
+            0
+          ],
+          "leader": 0,
+          "replicas": [
+            0
+          ]
+        },
+        "2": {
+          "isr": [
+            0
+          ],
+          "leader": 0,
+          "replicas": [
+            0
+          ]
+        }
+      },
+      "topic": "financial.transactions.v1"
+    }
+  },
+  "before": {
+    "db": {
+      "attempts": [],
+      "dead": [],
+      "results": [],
+      "totals": []
+    },
+    "kafka": {
+      "groups": {
+        "analytics": {
+          "group": "a4-native-1796852870-analytics",
+          "members": [
+            {
+              "id": "analytics-native-2-148110d0-3879-4deb-81e6-bd632bcb1a20",
+              "instance": "analytics-native-2",
+              "partitions": [
+                0,
+                1,
+                2
+              ]
+            }
+          ],
+          "offsets": {
+            "0": 68,
+            "1": 84,
+            "2": 90
+          },
+          "state": "STABLE"
+        },
+        "fraud": {
+          "group": "a4-native-1796852870-fraud",
+          "members": [
+            {
+              "id": "fraud-native-1-f9231c1a-0391-45d3-910a-481862cd4a69",
+              "instance": "fraud-native-1",
+              "partitions": [
+                0,
+                1,
+                2
+              ]
+            }
+          ],
+          "offsets": {
+            "0": 68,
+            "1": 84,
+            "2": 90
+          },
+          "state": "STABLE"
+        }
+      },
+      "partitions": {
+        "0": {
+          "isr": [
+            0
+          ],
+          "leader": 0,
+          "replicas": [
+            0
+          ]
+        },
+        "1": {
+          "isr": [
+            0
+          ],
+          "leader": 0,
+          "replicas": [
+            0
+          ]
+        },
+        "2": {
+          "isr": [
+            0
+          ],
+          "leader": 0,
+          "replicas": [
+            0
+          ]
+        }
+      },
+      "topic": "financial.transactions.v1"
+    }
+  },
+  "conflicting": {
+    "account_id": "e03-a9ab66c8b8-one",
+    "amount_minor": 500002,
+    "currency": "IRR",
+    "event_id": "e03-a9ab66c8b8-1",
+    "event_type": "withdrawal",
+    "occurred_at": "2026-12-10T00:00:00Z",
+    "run_id": "e03-a9ab66c8b8",
+    "schema_version": 1,
+    "sequence_no": 1,
+    "transaction_id": "tx-e03-a9ab66c8b8-1"
+  },
+  "events": [
+    {
+      "account_id": "e03-a9ab66c8b8-one",
+      "amount_minor": 500001,
+      "currency": "IRR",
+      "event_id": "e03-a9ab66c8b8-1",
+      "event_type": "withdrawal",
+      "occurred_at": "2026-12-10T00:00:00Z",
+      "run_id": "e03-a9ab66c8b8",
+      "schema_version": 1,
+      "sequence_no": 1,
+      "transaction_id": "tx-e03-a9ab66c8b8-1"
+    }
+  ],
+  "id": "E03",
+  "initial": {
+    "db": {
+      "attempts": [
+        {
+          "attempt_id": 832,
+          "attempted_at": "2026-12-10 01:18:27.341189+03:30",
+          "event_id": "e03-a9ab66c8b8-1",
+          "instance": "analytics-native-2",
+          "outcome": "applied",
+          "retry_count": 0,
+          "service": "analytics",
+          "source_offset": 84,
+          "source_partition": 1
+        },
+        {
+          "attempt_id": 833,
+          "attempted_at": "2026-12-10 01:18:27.341876+03:30",
+          "event_id": "e03-a9ab66c8b8-1",
+          "instance": "fraud-native-1",
+          "outcome": "applied",
+          "retry_count": 0,
+          "service": "fraud",
+          "source_offset": 84,
+          "source_partition": 1
+        }
+      ],
+      "dead": [],
+      "results": [
+        {
+          "account_id": "e03-a9ab66c8b8-one",
+          "applied_order": 821,
+          "delta_minor": -500001,
+          "event_id": "e03-a9ab66c8b8-1",
+          "flagged": null,
+          "sequence_no": 1,
+          "service": "analytics",
+          "source_offset": 84,
+          "source_partition": 1
+        },
+        {
+          "account_id": "e03-a9ab66c8b8-one",
+          "applied_order": 822,
+          "delta_minor": null,
+          "event_id": "e03-a9ab66c8b8-1",
+          "flagged": true,
+          "sequence_no": 1,
+          "service": "fraud",
+          "source_offset": 84,
+          "source_partition": 1
+        }
+      ],
+      "totals": [
+        {
+          "account_id": "e03-a9ab66c8b8-one",
+          "event_count": 1,
+          "net_minor": "-500001"
+        }
+      ]
+    },
+    "kafka": {
+      "groups": {
+        "analytics": {
+          "group": "a4-native-1796852870-analytics",
+          "members": [
+            {
+              "id": "analytics-native-2-148110d0-3879-4deb-81e6-bd632bcb1a20",
+              "instance": "analytics-native-2",
+              "partitions": [
+                0,
+                1,
+                2
+              ]
+            }
+          ],
+          "offsets": {
+            "0": 68,
+            "1": 85,
+            "2": 90
+          },
+          "state": "STABLE"
+        },
+        "fraud": {
+          "group": "a4-native-1796852870-fraud",
+          "members": [
+            {
+              "id": "fraud-native-1-f9231c1a-0391-45d3-910a-481862cd4a69",
+              "instance": "fraud-native-1",
+              "partitions": [
+                0,
+                1,
+                2
+              ]
+            }
+          ],
+          "offsets": {
+            "0": 68,
+            "1": 85,
+            "2": 90
+          },
+          "state": "STABLE"
+        }
+      },
+      "partitions": {
+        "0": {
+          "isr": [
+            0
+          ],
+          "leader": 0,
+          "replicas": [
+            0
+          ]
+        },
+        "1": {
+          "isr": [
+            0
+          ],
+          "leader": 0,
+          "replicas": [
+            0
+          ]
+        },
+        "2": {
+          "isr": [
+            0
+          ],
+          "leader": 0,
+          "replicas": [
+            0
+          ]
+        }
+      },
+      "topic": "financial.transactions.v1"
+    }
+  },
+  "receipts": [
+    {
+      "event_id": "e03-a9ab66c8b8-1",
+      "offset": 84,
+      "partition": 1,
+      "topic": "financial.transactions.v1"
+    },
+    {
+      "event_id": "e03-a9ab66c8b8-1",
+      "offset": 85,
+      "partition": 1,
+      "topic": "financial.transactions.v1"
+    },
+    {
+      "event_id": "e03-a9ab66c8b8-1",
+      "offset": 86,
+      "partition": 1,
+      "topic": "financial.transactions.v1"
+    }
+  ],
+  "records": [
+    {
+      "headers": [],
+      "key_hex": "6530332d613961623636633862382d6f6e65",
+      "offset": 84,
+      "partition": 1,
+      "value_hex": "7b226163636f756e745f6964223a226530332d613961623636633862382d6f6e65222c22616d6f756e745f6d696e6f72223a3530303030312c2263757272656e6379223a22495252222c226576656e745f6964223a226530332d613961623636633862382d31222c226576656e745f74797065223a227769746864726177616c222c226f636375727265645f6174223a22323032362d31322d31305430303a30303a30305a222c2272756e5f6964223a226530332d61396162363663386238222c22736368656d615f76657273696f6e223a312c2273657175656e63655f6e6f223a312c227472616e73616374696f6e5f6964223a2274782d6530332d613961623636633862382d31227d"
+    },
+    {
+      "headers": [],
+      "key_hex": "6530332d613961623636633862382d6f6e65",
+      "offset": 85,
+      "partition": 1,
+      "value_hex": "7b226163636f756e745f6964223a226530332d613961623636633862382d6f6e65222c22616d6f756e745f6d696e6f72223a3530303030312c2263757272656e6379223a22495252222c226576656e745f6964223a226530332d613961623636633862382d31222c226576656e745f74797065223a227769746864726177616c222c226f636375727265645f6174223a22323032362d31322d31305430303a30303a30305a222c2272756e5f6964223a226530332d61396162363663386238222c22736368656d615f76657273696f6e223a312c2273657175656e63655f6e6f223a312c227472616e73616374696f6e5f6964223a2274782d6530332d613961623636633862382d31227d"
+    },
+    {
+      "headers": [],
+      "key_hex": "6530332d613961623636633862382d6f6e65",
+      "offset": 86,
+      "partition": 1,
+      "value_hex": "7b226163636f756e745f6964223a226530332d613961623636633862382d6f6e65222c22616d6f756e745f6d696e6f72223a3530303030322c2263757272656e6379223a22495252222c226576656e745f6964223a226530332d613961623636633862382d31222c226576656e745f74797065223a227769746864726177616c222c226f636375727265645f6174223a22323032362d31322d31305430303a30303a30305a222c2272756e5f6964223a226530332d61396162363663386238222c22736368656d615f76657273696f6e223a312c2273657175656e63655f6e6f223a312c227472616e73616374696f6e5f6964223a2274782d6530332d613961623636633862382d31227d"
+    }
+  ],
+  "run": "e03-a9ab66c8b8"
+}

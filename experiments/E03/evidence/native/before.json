@@ -1,0 +1,82 @@
+{
+  "db": {
+    "attempts": [],
+    "dead": [],
+    "results": [],
+    "totals": []
+  },
+  "kafka": {
+    "groups": {
+      "analytics": {
+        "group": "a4-native-1796852870-analytics",
+        "members": [
+          {
+            "id": "analytics-native-2-148110d0-3879-4deb-81e6-bd632bcb1a20",
+            "instance": "analytics-native-2",
+            "partitions": [
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "offsets": {
+          "0": 68,
+          "1": 84,
+          "2": 90
+        },
+        "state": "STABLE"
+      },
+      "fraud": {
+        "group": "a4-native-1796852870-fraud",
+        "members": [
+          {
+            "id": "fraud-native-1-f9231c1a-0391-45d3-910a-481862cd4a69",
+            "instance": "fraud-native-1",
+            "partitions": [
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "offsets": {
+          "0": 68,
+          "1": 84,
+          "2": 90
+        },
+        "state": "STABLE"
+      }
+    },
+    "partitions": {
+      "0": {
+        "isr": [
+          0
+        ],
+        "leader": 0,
+        "replicas": [
+          0
+        ]
+      },
+      "1": {
+        "isr": [
+          0
+        ],
+        "leader": 0,
+        "replicas": [
+          0
+        ]
+      },
+      "2": {
+        "isr": [
+          0
+        ],
+        "leader": 0,
+        "replicas": [
+          0
+        ]
+      }
+    },
+    "topic": "financial.transactions.v1"
+  }
+}

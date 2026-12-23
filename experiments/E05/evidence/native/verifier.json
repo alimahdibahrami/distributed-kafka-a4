@@ -1,0 +1,372 @@
+[
+  {
+    "name": "empty isolated DB cohort",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "three or more Kafka partitions",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "distinct consumer groups",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "all ACK coordinates independently read in Kafka",
+    "status": "PASS",
+    "observed": [
+      [
+        1,
+        93
+      ],
+      [
+        1,
+        94
+      ],
+      [
+        1,
+        95
+      ],
+      [
+        1,
+        96
+      ]
+    ],
+    "expected": [
+      [
+        1,
+        93
+      ],
+      [
+        1,
+        94
+      ],
+      [
+        1,
+        95
+      ],
+      [
+        1,
+        96
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "every Kafka payload equals independently generated sent JSON",
+    "status": "PASS",
+    "observed": [
+      {
+        "account_id": "e05-1119e284e6-one",
+        "amount_minor": 500001,
+        "currency": "IRR",
+        "event_id": "e05-1119e284e6-1",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e05-1119e284e6",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e05-1119e284e6-1"
+      },
+      {
+        "account_id": "e05-1119e284e6-one",
+        "amount_minor": -1,
+        "currency": "IRR",
+        "event_id": "e05-1119e284e6-2",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e05-1119e284e6",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e05-1119e284e6-2"
+      },
+      {
+        "account_id": "e05-1119e284e6-one",
+        "amount_minor": 500003,
+        "currency": "IRR",
+        "event_id": "e05-1119e284e6-3",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e05-1119e284e6",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e05-1119e284e6-3"
+      },
+      {
+        "account_id": "e05-1119e284e6-one",
+        "amount_minor": 500002,
+        "currency": "IRR",
+        "event_id": "e05-1119e284e6-2",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e05-1119e284e6",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e05-1119e284e6-2"
+      }
+    ],
+    "expected": [
+      {
+        "account_id": "e05-1119e284e6-one",
+        "amount_minor": 500001,
+        "currency": "IRR",
+        "event_id": "e05-1119e284e6-1",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e05-1119e284e6",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e05-1119e284e6-1"
+      },
+      {
+        "account_id": "e05-1119e284e6-one",
+        "amount_minor": -1,
+        "currency": "IRR",
+        "event_id": "e05-1119e284e6-2",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e05-1119e284e6",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e05-1119e284e6-2"
+      },
+      {
+        "account_id": "e05-1119e284e6-one",
+        "amount_minor": 500003,
+        "currency": "IRR",
+        "event_id": "e05-1119e284e6-3",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e05-1119e284e6",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e05-1119e284e6-3"
+      },
+      {
+        "account_id": "e05-1119e284e6-one",
+        "amount_minor": 500002,
+        "currency": "IRR",
+        "event_id": "e05-1119e284e6-2",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e05-1119e284e6",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e05-1119e284e6-2"
+      }
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "Kafka keys match account",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "analytics exactly one result per expected event",
+    "status": "PASS",
+    "observed": [
+      "e05-1119e284e6-1",
+      "e05-1119e284e6-2",
+      "e05-1119e284e6-3"
+    ],
+    "expected": [
+      "e05-1119e284e6-1",
+      "e05-1119e284e6-2",
+      "e05-1119e284e6-3"
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "analytics offsets cover every ACK coordinate",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "analytics expected result values",
+    "status": "PASS",
+    "observed": [
+      [
+        "e05-1119e284e6-1",
+        -500001
+      ],
+      [
+        "e05-1119e284e6-2",
+        500002
+      ],
+      [
+        "e05-1119e284e6-3",
+        -500003
+      ]
+    ],
+    "expected": [
+      [
+        "e05-1119e284e6-1",
+        -500001
+      ],
+      [
+        "e05-1119e284e6-2",
+        500002
+      ],
+      [
+        "e05-1119e284e6-3",
+        -500003
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "fraud exactly one result per expected event",
+    "status": "PASS",
+    "observed": [
+      "e05-1119e284e6-1",
+      "e05-1119e284e6-2",
+      "e05-1119e284e6-3"
+    ],
+    "expected": [
+      "e05-1119e284e6-1",
+      "e05-1119e284e6-2",
+      "e05-1119e284e6-3"
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "fraud offsets cover every ACK coordinate",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "fraud expected result values",
+    "status": "PASS",
+    "observed": [
+      [
+        "e05-1119e284e6-1",
+        true
+      ],
+      [
+        "e05-1119e284e6-2",
+        false
+      ],
+      [
+        "e05-1119e284e6-3",
+        true
+      ]
+    ],
+    "expected": [
+      [
+        "e05-1119e284e6-1",
+        true
+      ],
+      [
+        "e05-1119e284e6-2",
+        false
+      ],
+      [
+        "e05-1119e284e6-3",
+        true
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "analytics persisted balance and event counts",
+    "status": "PASS",
+    "observed": {
+      "e05-1119e284e6-one": [
+        -500002,
+        3
+      ]
+    },
+    "expected": {
+      "e05-1119e284e6-one": [
+        -500002,
+        3
+      ]
+    },
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "both groups retain byte-identical invalid payload with zero permanent retries",
+    "status": "PASS",
+    "observed": [
+      "analytics",
+      "fraud"
+    ],
+    "expected": [
+      "analytics",
+      "fraud"
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "good neighbors apply while bad event remains isolated",
+    "status": "PASS",
+    "observed": [
+      "e05-1119e284e6-1",
+      "e05-1119e284e6-1",
+      "e05-1119e284e6-3",
+      "e05-1119e284e6-3"
+    ],
+    "expected": [
+      "e05-1119e284e6-1",
+      "e05-1119e284e6-1",
+      "e05-1119e284e6-3",
+      "e05-1119e284e6-3"
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "corrected record carries source reference",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  }
+]

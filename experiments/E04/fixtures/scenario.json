@@ -1,0 +1,10 @@
+{
+  "accounts": [
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "sequences": 3,
+  "initial_batch": 48
+}

@@ -1,0 +1,74 @@
+{
+  "groups": {
+    "analytics": {
+      "group": "a4-native-1796852870-analytics",
+      "members": [
+        {
+          "id": "analytics-native-3-1bd49306-d5f8-4661-8a5e-24d2970cdee0",
+          "instance": "analytics-native-3",
+          "partitions": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "offsets": {
+        "0": 54,
+        "1": 67,
+        "2": 90
+      },
+      "state": "STABLE"
+    },
+    "fraud": {
+      "group": "a4-native-1796852870-fraud",
+      "members": [
+        {
+          "id": "fraud-native-1-0b1ae754-bcc9-4f3e-9029-80e49d4d38f9",
+          "instance": "fraud-native-1",
+          "partitions": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "offsets": {
+        "0": 68,
+        "1": 84,
+        "2": 90
+      },
+      "state": "STABLE"
+    }
+  },
+  "partitions": {
+    "0": {
+      "isr": [
+        0
+      ],
+      "leader": 0,
+      "replicas": [
+        0
+      ]
+    },
+    "1": {
+      "isr": [
+        0
+      ],
+      "leader": 0,
+      "replicas": [
+        0
+      ]
+    },
+    "2": {
+      "isr": [
+        0
+      ],
+      "leader": 0,
+      "replicas": [
+        0
+      ]
+    }
+  },
+  "topic": "financial.transactions.v1"
+}

@@ -1,0 +1,511 @@
+[
+  {
+    "name": "empty isolated DB cohort",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "three or more Kafka partitions",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "distinct consumer groups",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "all ACK coordinates independently read in Kafka",
+    "status": "PASS",
+    "observed": [
+      [
+        1,
+        97
+      ],
+      [
+        1,
+        98
+      ],
+      [
+        1,
+        99
+      ]
+    ],
+    "expected": [
+      [
+        1,
+        97
+      ],
+      [
+        1,
+        98
+      ],
+      [
+        1,
+        99
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "every Kafka payload equals independently generated sent JSON",
+    "status": "PASS",
+    "observed": [
+      {
+        "account_id": "e06-546f122256-one",
+        "amount_minor": 500001,
+        "currency": "IRR",
+        "event_id": "e06-546f122256-1",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e06-546f122256",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e06-546f122256-1"
+      },
+      {
+        "account_id": "e06-546f122256-one",
+        "amount_minor": 500002,
+        "currency": "IRR",
+        "event_id": "e06-546f122256-2",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e06-546f122256",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e06-546f122256-2"
+      },
+      {
+        "account_id": "e06-546f122256-one",
+        "amount_minor": 500003,
+        "currency": "IRR",
+        "event_id": "e06-546f122256-3",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e06-546f122256",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e06-546f122256-3"
+      }
+    ],
+    "expected": [
+      {
+        "account_id": "e06-546f122256-one",
+        "amount_minor": 500001,
+        "currency": "IRR",
+        "event_id": "e06-546f122256-1",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e06-546f122256",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e06-546f122256-1"
+      },
+      {
+        "account_id": "e06-546f122256-one",
+        "amount_minor": 500002,
+        "currency": "IRR",
+        "event_id": "e06-546f122256-2",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e06-546f122256",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e06-546f122256-2"
+      },
+      {
+        "account_id": "e06-546f122256-one",
+        "amount_minor": 500003,
+        "currency": "IRR",
+        "event_id": "e06-546f122256-3",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e06-546f122256",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e06-546f122256-3"
+      }
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "Kafka keys match account",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "analytics exactly one result per expected event",
+    "status": "PASS",
+    "observed": [
+      "e06-546f122256-1",
+      "e06-546f122256-2",
+      "e06-546f122256-3"
+    ],
+    "expected": [
+      "e06-546f122256-1",
+      "e06-546f122256-2",
+      "e06-546f122256-3"
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "analytics offsets cover every ACK coordinate",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "analytics expected result values",
+    "status": "PASS",
+    "observed": [
+      [
+        "e06-546f122256-1",
+        -500001
+      ],
+      [
+        "e06-546f122256-2",
+        500002
+      ],
+      [
+        "e06-546f122256-3",
+        -500003
+      ]
+    ],
+    "expected": [
+      [
+        "e06-546f122256-1",
+        -500001
+      ],
+      [
+        "e06-546f122256-2",
+        500002
+      ],
+      [
+        "e06-546f122256-3",
+        -500003
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "fraud exactly one result per expected event",
+    "status": "PASS",
+    "observed": [
+      "e06-546f122256-1",
+      "e06-546f122256-2",
+      "e06-546f122256-3"
+    ],
+    "expected": [
+      "e06-546f122256-1",
+      "e06-546f122256-2",
+      "e06-546f122256-3"
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "fraud offsets cover every ACK coordinate",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "fraud expected result values",
+    "status": "PASS",
+    "observed": [
+      [
+        "e06-546f122256-1",
+        true
+      ],
+      [
+        "e06-546f122256-2",
+        false
+      ],
+      [
+        "e06-546f122256-3",
+        true
+      ]
+    ],
+    "expected": [
+      [
+        "e06-546f122256-1",
+        true
+      ],
+      [
+        "e06-546f122256-2",
+        false
+      ],
+      [
+        "e06-546f122256-3",
+        true
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "analytics persisted balance and event counts",
+    "status": "PASS",
+    "observed": {
+      "e06-546f122256-one": [
+        -500002,
+        3
+      ]
+    },
+    "expected": {
+      "e06-546f122256-one": [
+        -500002,
+        3
+      ]
+    },
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "reset with no live members",
+    "status": "PASS",
+    "observed": [],
+    "expected": [],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "reset readback targets original known position",
+    "status": "PASS",
+    "observed": 97,
+    "expected": 97,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "same source coordinates actually replayed",
+    "status": "PASS",
+    "observed": [
+      [
+        1,
+        97
+      ],
+      [
+        1,
+        98
+      ],
+      [
+        1,
+        99
+      ]
+    ],
+    "expected": [
+      [
+        1,
+        97
+      ],
+      [
+        1,
+        98
+      ],
+      [
+        1,
+        99
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "DB unchanged after offset restart",
+    "status": "PASS",
+    "observed": [
+      [
+        {
+          "account_id": "e06-546f122256-one",
+          "applied_order": 857,
+          "delta_minor": -500001,
+          "event_id": "e06-546f122256-1",
+          "flagged": null,
+          "sequence_no": 1,
+          "service": "analytics",
+          "source_offset": 97,
+          "source_partition": 1
+        },
+        {
+          "account_id": "e06-546f122256-one",
+          "applied_order": 858,
+          "delta_minor": null,
+          "event_id": "e06-546f122256-1",
+          "flagged": true,
+          "sequence_no": 1,
+          "service": "fraud",
+          "source_offset": 97,
+          "source_partition": 1
+        },
+        {
+          "account_id": "e06-546f122256-one",
+          "applied_order": 859,
+          "delta_minor": 500002,
+          "event_id": "e06-546f122256-2",
+          "flagged": null,
+          "sequence_no": 2,
+          "service": "analytics",
+          "source_offset": 98,
+          "source_partition": 1
+        },
+        {
+          "account_id": "e06-546f122256-one",
+          "applied_order": 860,
+          "delta_minor": null,
+          "event_id": "e06-546f122256-2",
+          "flagged": false,
+          "sequence_no": 2,
+          "service": "fraud",
+          "source_offset": 98,
+          "source_partition": 1
+        },
+        {
+          "account_id": "e06-546f122256-one",
+          "applied_order": 861,
+          "delta_minor": null,
+          "event_id": "e06-546f122256-3",
+          "flagged": true,
+          "sequence_no": 3,
+          "service": "fraud",
+          "source_offset": 99,
+          "source_partition": 1
+        },
+        {
+          "account_id": "e06-546f122256-one",
+          "applied_order": 862,
+          "delta_minor": -500003,
+          "event_id": "e06-546f122256-3",
+          "flagged": null,
+          "sequence_no": 3,
+          "service": "analytics",
+          "source_offset": 99,
+          "source_partition": 1
+        }
+      ],
+      [
+        {
+          "account_id": "e06-546f122256-one",
+          "event_count": 3,
+          "net_minor": "-500002"
+        }
+      ]
+    ],
+    "expected": [
+      [
+        {
+          "account_id": "e06-546f122256-one",
+          "applied_order": 857,
+          "delta_minor": -500001,
+          "event_id": "e06-546f122256-1",
+          "flagged": null,
+          "sequence_no": 1,
+          "service": "analytics",
+          "source_offset": 97,
+          "source_partition": 1
+        },
+        {
+          "account_id": "e06-546f122256-one",
+          "applied_order": 858,
+          "delta_minor": null,
+          "event_id": "e06-546f122256-1",
+          "flagged": true,
+          "sequence_no": 1,
+          "service": "fraud",
+          "source_offset": 97,
+          "source_partition": 1
+        },
+        {
+          "account_id": "e06-546f122256-one",
+          "applied_order": 859,
+          "delta_minor": 500002,
+          "event_id": "e06-546f122256-2",
+          "flagged": null,
+          "sequence_no": 2,
+          "service": "analytics",
+          "source_offset": 98,
+          "source_partition": 1
+        },
+        {
+          "account_id": "e06-546f122256-one",
+          "applied_order": 860,
+          "delta_minor": null,
+          "event_id": "e06-546f122256-2",
+          "flagged": false,
+          "sequence_no": 2,
+          "service": "fraud",
+          "source_offset": 98,
+          "source_partition": 1
+        },
+        {
+          "account_id": "e06-546f122256-one",
+          "applied_order": 861,
+          "delta_minor": null,
+          "event_id": "e06-546f122256-3",
+          "flagged": true,
+          "sequence_no": 3,
+          "service": "fraud",
+          "source_offset": 99,
+          "source_partition": 1
+        },
+        {
+          "account_id": "e06-546f122256-one",
+          "applied_order": 862,
+          "delta_minor": -500003,
+          "event_id": "e06-546f122256-3",
+          "flagged": null,
+          "sequence_no": 3,
+          "service": "analytics",
+          "source_offset": 99,
+          "source_partition": 1
+        }
+      ],
+      [
+        {
+          "account_id": "e06-546f122256-one",
+          "event_count": 3,
+          "net_minor": "-500002"
+        }
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  }
+]

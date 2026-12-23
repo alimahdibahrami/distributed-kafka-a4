@@ -1,0 +1,3991 @@
+[
+  {
+    "name": "empty isolated DB cohort",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "three or more Kafka partitions",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "distinct consumer groups",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "all ACK coordinates independently read in Kafka",
+    "status": "PASS",
+    "observed": [
+      [
+        2,
+        54
+      ],
+      [
+        2,
+        55
+      ],
+      [
+        0,
+        50
+      ],
+      [
+        2,
+        56
+      ],
+      [
+        1,
+        66
+      ],
+      [
+        2,
+        57
+      ],
+      [
+        0,
+        51
+      ],
+      [
+        2,
+        58
+      ],
+      [
+        1,
+        67
+      ],
+      [
+        0,
+        52
+      ],
+      [
+        1,
+        68
+      ],
+      [
+        2,
+        59
+      ],
+      [
+        2,
+        60
+      ],
+      [
+        2,
+        61
+      ],
+      [
+        0,
+        53
+      ],
+      [
+        2,
+        62
+      ],
+      [
+        1,
+        69
+      ],
+      [
+        2,
+        63
+      ],
+      [
+        0,
+        54
+      ],
+      [
+        2,
+        64
+      ],
+      [
+        1,
+        70
+      ],
+      [
+        0,
+        55
+      ],
+      [
+        1,
+        71
+      ],
+      [
+        2,
+        65
+      ],
+      [
+        2,
+        66
+      ],
+      [
+        2,
+        67
+      ],
+      [
+        0,
+        56
+      ],
+      [
+        2,
+        68
+      ],
+      [
+        1,
+        72
+      ],
+      [
+        2,
+        69
+      ],
+      [
+        0,
+        57
+      ],
+      [
+        2,
+        70
+      ],
+      [
+        1,
+        73
+      ],
+      [
+        0,
+        58
+      ],
+      [
+        1,
+        74
+      ],
+      [
+        2,
+        71
+      ],
+      [
+        2,
+        72
+      ],
+      [
+        2,
+        73
+      ],
+      [
+        0,
+        59
+      ],
+      [
+        2,
+        74
+      ],
+      [
+        1,
+        75
+      ],
+      [
+        2,
+        75
+      ],
+      [
+        0,
+        60
+      ],
+      [
+        2,
+        76
+      ],
+      [
+        1,
+        76
+      ],
+      [
+        0,
+        61
+      ],
+      [
+        1,
+        77
+      ],
+      [
+        2,
+        77
+      ],
+      [
+        2,
+        78
+      ],
+      [
+        2,
+        79
+      ],
+      [
+        0,
+        62
+      ],
+      [
+        2,
+        80
+      ],
+      [
+        1,
+        78
+      ],
+      [
+        2,
+        81
+      ],
+      [
+        0,
+        63
+      ],
+      [
+        2,
+        82
+      ],
+      [
+        1,
+        79
+      ],
+      [
+        0,
+        64
+      ],
+      [
+        1,
+        80
+      ],
+      [
+        2,
+        83
+      ],
+      [
+        2,
+        84
+      ],
+      [
+        2,
+        85
+      ],
+      [
+        0,
+        65
+      ],
+      [
+        2,
+        86
+      ],
+      [
+        1,
+        81
+      ],
+      [
+        2,
+        87
+      ],
+      [
+        0,
+        66
+      ],
+      [
+        2,
+        88
+      ],
+      [
+        1,
+        82
+      ],
+      [
+        0,
+        67
+      ],
+      [
+        1,
+        83
+      ],
+      [
+        2,
+        89
+      ]
+    ],
+    "expected": [
+      [
+        2,
+        54
+      ],
+      [
+        2,
+        55
+      ],
+      [
+        0,
+        50
+      ],
+      [
+        2,
+        56
+      ],
+      [
+        1,
+        66
+      ],
+      [
+        2,
+        57
+      ],
+      [
+        0,
+        51
+      ],
+      [
+        2,
+        58
+      ],
+      [
+        1,
+        67
+      ],
+      [
+        0,
+        52
+      ],
+      [
+        1,
+        68
+      ],
+      [
+        2,
+        59
+      ],
+      [
+        2,
+        60
+      ],
+      [
+        2,
+        61
+      ],
+      [
+        0,
+        53
+      ],
+      [
+        2,
+        62
+      ],
+      [
+        1,
+        69
+      ],
+      [
+        2,
+        63
+      ],
+      [
+        0,
+        54
+      ],
+      [
+        2,
+        64
+      ],
+      [
+        1,
+        70
+      ],
+      [
+        0,
+        55
+      ],
+      [
+        1,
+        71
+      ],
+      [
+        2,
+        65
+      ],
+      [
+        2,
+        66
+      ],
+      [
+        2,
+        67
+      ],
+      [
+        0,
+        56
+      ],
+      [
+        2,
+        68
+      ],
+      [
+        1,
+        72
+      ],
+      [
+        2,
+        69
+      ],
+      [
+        0,
+        57
+      ],
+      [
+        2,
+        70
+      ],
+      [
+        1,
+        73
+      ],
+      [
+        0,
+        58
+      ],
+      [
+        1,
+        74
+      ],
+      [
+        2,
+        71
+      ],
+      [
+        2,
+        72
+      ],
+      [
+        2,
+        73
+      ],
+      [
+        0,
+        59
+      ],
+      [
+        2,
+        74
+      ],
+      [
+        1,
+        75
+      ],
+      [
+        2,
+        75
+      ],
+      [
+        0,
+        60
+      ],
+      [
+        2,
+        76
+      ],
+      [
+        1,
+        76
+      ],
+      [
+        0,
+        61
+      ],
+      [
+        1,
+        77
+      ],
+      [
+        2,
+        77
+      ],
+      [
+        2,
+        78
+      ],
+      [
+        2,
+        79
+      ],
+      [
+        0,
+        62
+      ],
+      [
+        2,
+        80
+      ],
+      [
+        1,
+        78
+      ],
+      [
+        2,
+        81
+      ],
+      [
+        0,
+        63
+      ],
+      [
+        2,
+        82
+      ],
+      [
+        1,
+        79
+      ],
+      [
+        0,
+        64
+      ],
+      [
+        1,
+        80
+      ],
+      [
+        2,
+        83
+      ],
+      [
+        2,
+        84
+      ],
+      [
+        2,
+        85
+      ],
+      [
+        0,
+        65
+      ],
+      [
+        2,
+        86
+      ],
+      [
+        1,
+        81
+      ],
+      [
+        2,
+        87
+      ],
+      [
+        0,
+        66
+      ],
+      [
+        2,
+        88
+      ],
+      [
+        1,
+        82
+      ],
+      [
+        0,
+        67
+      ],
+      [
+        1,
+        83
+      ],
+      [
+        2,
+        89
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "every Kafka payload equals independently generated sent JSON",
+    "status": "PASS",
+    "observed": [
+      {
+        "account_id": "e02-8447a4982f-a",
+        "amount_minor": 500001,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-1",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-1"
+      },
+      {
+        "account_id": "e02-8447a4982f-b",
+        "amount_minor": 500002,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-2",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-2"
+      },
+      {
+        "account_id": "e02-8447a4982f-c",
+        "amount_minor": 500003,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-3",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-3"
+      },
+      {
+        "account_id": "e02-8447a4982f-d",
+        "amount_minor": 500004,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-4",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-4"
+      },
+      {
+        "account_id": "e02-8447a4982f-e",
+        "amount_minor": 500005,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-5",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-5"
+      },
+      {
+        "account_id": "e02-8447a4982f-f",
+        "amount_minor": 500006,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-6",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-6"
+      },
+      {
+        "account_id": "e02-8447a4982f-g",
+        "amount_minor": 500007,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-7",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-7"
+      },
+      {
+        "account_id": "e02-8447a4982f-h",
+        "amount_minor": 500008,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-8",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-8"
+      },
+      {
+        "account_id": "e02-8447a4982f-i",
+        "amount_minor": 500009,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-9",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-9"
+      },
+      {
+        "account_id": "e02-8447a4982f-j",
+        "amount_minor": 500010,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-10",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-10"
+      },
+      {
+        "account_id": "e02-8447a4982f-k",
+        "amount_minor": 500011,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-11",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-11"
+      },
+      {
+        "account_id": "e02-8447a4982f-l",
+        "amount_minor": 500012,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-12",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-12"
+      },
+      {
+        "account_id": "e02-8447a4982f-a",
+        "amount_minor": 500013,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-13",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-13"
+      },
+      {
+        "account_id": "e02-8447a4982f-b",
+        "amount_minor": 500014,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-14",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-14"
+      },
+      {
+        "account_id": "e02-8447a4982f-c",
+        "amount_minor": 500015,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-15",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-15"
+      },
+      {
+        "account_id": "e02-8447a4982f-d",
+        "amount_minor": 500016,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-16",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-16"
+      },
+      {
+        "account_id": "e02-8447a4982f-e",
+        "amount_minor": 500017,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-17",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-17"
+      },
+      {
+        "account_id": "e02-8447a4982f-f",
+        "amount_minor": 500018,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-18",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-18"
+      },
+      {
+        "account_id": "e02-8447a4982f-g",
+        "amount_minor": 500019,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-19",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-19"
+      },
+      {
+        "account_id": "e02-8447a4982f-h",
+        "amount_minor": 500020,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-20",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-20"
+      },
+      {
+        "account_id": "e02-8447a4982f-i",
+        "amount_minor": 500021,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-21",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-21"
+      },
+      {
+        "account_id": "e02-8447a4982f-j",
+        "amount_minor": 500022,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-22",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-22"
+      },
+      {
+        "account_id": "e02-8447a4982f-k",
+        "amount_minor": 500023,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-23",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-23"
+      },
+      {
+        "account_id": "e02-8447a4982f-l",
+        "amount_minor": 500024,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-24",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-24"
+      },
+      {
+        "account_id": "e02-8447a4982f-a",
+        "amount_minor": 500025,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-25",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-25"
+      },
+      {
+        "account_id": "e02-8447a4982f-b",
+        "amount_minor": 500026,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-26",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-26"
+      },
+      {
+        "account_id": "e02-8447a4982f-c",
+        "amount_minor": 500027,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-27",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-27"
+      },
+      {
+        "account_id": "e02-8447a4982f-d",
+        "amount_minor": 500028,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-28",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-28"
+      },
+      {
+        "account_id": "e02-8447a4982f-e",
+        "amount_minor": 500029,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-29",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-29"
+      },
+      {
+        "account_id": "e02-8447a4982f-f",
+        "amount_minor": 500030,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-30",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-30"
+      },
+      {
+        "account_id": "e02-8447a4982f-g",
+        "amount_minor": 500031,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-31",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-31"
+      },
+      {
+        "account_id": "e02-8447a4982f-h",
+        "amount_minor": 500032,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-32",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-32"
+      },
+      {
+        "account_id": "e02-8447a4982f-i",
+        "amount_minor": 500033,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-33",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-33"
+      },
+      {
+        "account_id": "e02-8447a4982f-j",
+        "amount_minor": 500034,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-34",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-34"
+      },
+      {
+        "account_id": "e02-8447a4982f-k",
+        "amount_minor": 500035,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-35",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-35"
+      },
+      {
+        "account_id": "e02-8447a4982f-l",
+        "amount_minor": 500036,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-36",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-36"
+      },
+      {
+        "account_id": "e02-8447a4982f-a",
+        "amount_minor": 500037,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-37",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-37"
+      },
+      {
+        "account_id": "e02-8447a4982f-b",
+        "amount_minor": 500038,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-38",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-38"
+      },
+      {
+        "account_id": "e02-8447a4982f-c",
+        "amount_minor": 500039,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-39",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-39"
+      },
+      {
+        "account_id": "e02-8447a4982f-d",
+        "amount_minor": 500040,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-40",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-40"
+      },
+      {
+        "account_id": "e02-8447a4982f-e",
+        "amount_minor": 500041,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-41",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-41"
+      },
+      {
+        "account_id": "e02-8447a4982f-f",
+        "amount_minor": 500042,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-42",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-42"
+      },
+      {
+        "account_id": "e02-8447a4982f-g",
+        "amount_minor": 500043,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-43",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-43"
+      },
+      {
+        "account_id": "e02-8447a4982f-h",
+        "amount_minor": 500044,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-44",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-44"
+      },
+      {
+        "account_id": "e02-8447a4982f-i",
+        "amount_minor": 500045,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-45",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-45"
+      },
+      {
+        "account_id": "e02-8447a4982f-j",
+        "amount_minor": 500046,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-46",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-46"
+      },
+      {
+        "account_id": "e02-8447a4982f-k",
+        "amount_minor": 500047,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-47",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-47"
+      },
+      {
+        "account_id": "e02-8447a4982f-l",
+        "amount_minor": 500048,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-48",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-48"
+      },
+      {
+        "account_id": "e02-8447a4982f-a",
+        "amount_minor": 500049,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-49",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-49"
+      },
+      {
+        "account_id": "e02-8447a4982f-b",
+        "amount_minor": 500050,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-50",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-50"
+      },
+      {
+        "account_id": "e02-8447a4982f-c",
+        "amount_minor": 500051,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-51",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-51"
+      },
+      {
+        "account_id": "e02-8447a4982f-d",
+        "amount_minor": 500052,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-52",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-52"
+      },
+      {
+        "account_id": "e02-8447a4982f-e",
+        "amount_minor": 500053,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-53",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-53"
+      },
+      {
+        "account_id": "e02-8447a4982f-f",
+        "amount_minor": 500054,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-54",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-54"
+      },
+      {
+        "account_id": "e02-8447a4982f-g",
+        "amount_minor": 500055,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-55",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-55"
+      },
+      {
+        "account_id": "e02-8447a4982f-h",
+        "amount_minor": 500056,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-56",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-56"
+      },
+      {
+        "account_id": "e02-8447a4982f-i",
+        "amount_minor": 500057,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-57",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-57"
+      },
+      {
+        "account_id": "e02-8447a4982f-j",
+        "amount_minor": 500058,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-58",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-58"
+      },
+      {
+        "account_id": "e02-8447a4982f-k",
+        "amount_minor": 500059,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-59",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-59"
+      },
+      {
+        "account_id": "e02-8447a4982f-l",
+        "amount_minor": 500060,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-60",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-60"
+      },
+      {
+        "account_id": "e02-8447a4982f-a",
+        "amount_minor": 500061,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-61",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-61"
+      },
+      {
+        "account_id": "e02-8447a4982f-b",
+        "amount_minor": 500062,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-62",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-62"
+      },
+      {
+        "account_id": "e02-8447a4982f-c",
+        "amount_minor": 500063,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-63",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-63"
+      },
+      {
+        "account_id": "e02-8447a4982f-d",
+        "amount_minor": 500064,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-64",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-64"
+      },
+      {
+        "account_id": "e02-8447a4982f-e",
+        "amount_minor": 500065,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-65",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-65"
+      },
+      {
+        "account_id": "e02-8447a4982f-f",
+        "amount_minor": 500066,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-66",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-66"
+      },
+      {
+        "account_id": "e02-8447a4982f-g",
+        "amount_minor": 500067,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-67",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-67"
+      },
+      {
+        "account_id": "e02-8447a4982f-h",
+        "amount_minor": 500068,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-68",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-68"
+      },
+      {
+        "account_id": "e02-8447a4982f-i",
+        "amount_minor": 500069,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-69",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-69"
+      },
+      {
+        "account_id": "e02-8447a4982f-j",
+        "amount_minor": 500070,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-70",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-70"
+      },
+      {
+        "account_id": "e02-8447a4982f-k",
+        "amount_minor": 500071,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-71",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-71"
+      },
+      {
+        "account_id": "e02-8447a4982f-l",
+        "amount_minor": 500072,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-72",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-72"
+      }
+    ],
+    "expected": [
+      {
+        "account_id": "e02-8447a4982f-a",
+        "amount_minor": 500001,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-1",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-1"
+      },
+      {
+        "account_id": "e02-8447a4982f-b",
+        "amount_minor": 500002,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-2",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-2"
+      },
+      {
+        "account_id": "e02-8447a4982f-c",
+        "amount_minor": 500003,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-3",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-3"
+      },
+      {
+        "account_id": "e02-8447a4982f-d",
+        "amount_minor": 500004,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-4",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-4"
+      },
+      {
+        "account_id": "e02-8447a4982f-e",
+        "amount_minor": 500005,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-5",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-5"
+      },
+      {
+        "account_id": "e02-8447a4982f-f",
+        "amount_minor": 500006,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-6",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-6"
+      },
+      {
+        "account_id": "e02-8447a4982f-g",
+        "amount_minor": 500007,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-7",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-7"
+      },
+      {
+        "account_id": "e02-8447a4982f-h",
+        "amount_minor": 500008,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-8",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-8"
+      },
+      {
+        "account_id": "e02-8447a4982f-i",
+        "amount_minor": 500009,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-9",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-9"
+      },
+      {
+        "account_id": "e02-8447a4982f-j",
+        "amount_minor": 500010,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-10",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-10"
+      },
+      {
+        "account_id": "e02-8447a4982f-k",
+        "amount_minor": 500011,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-11",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-11"
+      },
+      {
+        "account_id": "e02-8447a4982f-l",
+        "amount_minor": 500012,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-12",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 1,
+        "transaction_id": "tx-e02-8447a4982f-12"
+      },
+      {
+        "account_id": "e02-8447a4982f-a",
+        "amount_minor": 500013,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-13",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-13"
+      },
+      {
+        "account_id": "e02-8447a4982f-b",
+        "amount_minor": 500014,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-14",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-14"
+      },
+      {
+        "account_id": "e02-8447a4982f-c",
+        "amount_minor": 500015,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-15",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-15"
+      },
+      {
+        "account_id": "e02-8447a4982f-d",
+        "amount_minor": 500016,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-16",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-16"
+      },
+      {
+        "account_id": "e02-8447a4982f-e",
+        "amount_minor": 500017,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-17",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-17"
+      },
+      {
+        "account_id": "e02-8447a4982f-f",
+        "amount_minor": 500018,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-18",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-18"
+      },
+      {
+        "account_id": "e02-8447a4982f-g",
+        "amount_minor": 500019,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-19",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-19"
+      },
+      {
+        "account_id": "e02-8447a4982f-h",
+        "amount_minor": 500020,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-20",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-20"
+      },
+      {
+        "account_id": "e02-8447a4982f-i",
+        "amount_minor": 500021,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-21",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-21"
+      },
+      {
+        "account_id": "e02-8447a4982f-j",
+        "amount_minor": 500022,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-22",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-22"
+      },
+      {
+        "account_id": "e02-8447a4982f-k",
+        "amount_minor": 500023,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-23",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-23"
+      },
+      {
+        "account_id": "e02-8447a4982f-l",
+        "amount_minor": 500024,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-24",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 2,
+        "transaction_id": "tx-e02-8447a4982f-24"
+      },
+      {
+        "account_id": "e02-8447a4982f-a",
+        "amount_minor": 500025,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-25",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-25"
+      },
+      {
+        "account_id": "e02-8447a4982f-b",
+        "amount_minor": 500026,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-26",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-26"
+      },
+      {
+        "account_id": "e02-8447a4982f-c",
+        "amount_minor": 500027,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-27",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-27"
+      },
+      {
+        "account_id": "e02-8447a4982f-d",
+        "amount_minor": 500028,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-28",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-28"
+      },
+      {
+        "account_id": "e02-8447a4982f-e",
+        "amount_minor": 500029,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-29",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-29"
+      },
+      {
+        "account_id": "e02-8447a4982f-f",
+        "amount_minor": 500030,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-30",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-30"
+      },
+      {
+        "account_id": "e02-8447a4982f-g",
+        "amount_minor": 500031,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-31",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-31"
+      },
+      {
+        "account_id": "e02-8447a4982f-h",
+        "amount_minor": 500032,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-32",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-32"
+      },
+      {
+        "account_id": "e02-8447a4982f-i",
+        "amount_minor": 500033,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-33",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-33"
+      },
+      {
+        "account_id": "e02-8447a4982f-j",
+        "amount_minor": 500034,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-34",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-34"
+      },
+      {
+        "account_id": "e02-8447a4982f-k",
+        "amount_minor": 500035,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-35",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-35"
+      },
+      {
+        "account_id": "e02-8447a4982f-l",
+        "amount_minor": 500036,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-36",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 3,
+        "transaction_id": "tx-e02-8447a4982f-36"
+      },
+      {
+        "account_id": "e02-8447a4982f-a",
+        "amount_minor": 500037,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-37",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-37"
+      },
+      {
+        "account_id": "e02-8447a4982f-b",
+        "amount_minor": 500038,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-38",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-38"
+      },
+      {
+        "account_id": "e02-8447a4982f-c",
+        "amount_minor": 500039,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-39",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-39"
+      },
+      {
+        "account_id": "e02-8447a4982f-d",
+        "amount_minor": 500040,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-40",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-40"
+      },
+      {
+        "account_id": "e02-8447a4982f-e",
+        "amount_minor": 500041,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-41",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-41"
+      },
+      {
+        "account_id": "e02-8447a4982f-f",
+        "amount_minor": 500042,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-42",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-42"
+      },
+      {
+        "account_id": "e02-8447a4982f-g",
+        "amount_minor": 500043,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-43",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-43"
+      },
+      {
+        "account_id": "e02-8447a4982f-h",
+        "amount_minor": 500044,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-44",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-44"
+      },
+      {
+        "account_id": "e02-8447a4982f-i",
+        "amount_minor": 500045,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-45",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-45"
+      },
+      {
+        "account_id": "e02-8447a4982f-j",
+        "amount_minor": 500046,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-46",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-46"
+      },
+      {
+        "account_id": "e02-8447a4982f-k",
+        "amount_minor": 500047,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-47",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-47"
+      },
+      {
+        "account_id": "e02-8447a4982f-l",
+        "amount_minor": 500048,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-48",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 4,
+        "transaction_id": "tx-e02-8447a4982f-48"
+      },
+      {
+        "account_id": "e02-8447a4982f-a",
+        "amount_minor": 500049,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-49",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-49"
+      },
+      {
+        "account_id": "e02-8447a4982f-b",
+        "amount_minor": 500050,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-50",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-50"
+      },
+      {
+        "account_id": "e02-8447a4982f-c",
+        "amount_minor": 500051,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-51",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-51"
+      },
+      {
+        "account_id": "e02-8447a4982f-d",
+        "amount_minor": 500052,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-52",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-52"
+      },
+      {
+        "account_id": "e02-8447a4982f-e",
+        "amount_minor": 500053,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-53",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-53"
+      },
+      {
+        "account_id": "e02-8447a4982f-f",
+        "amount_minor": 500054,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-54",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-54"
+      },
+      {
+        "account_id": "e02-8447a4982f-g",
+        "amount_minor": 500055,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-55",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-55"
+      },
+      {
+        "account_id": "e02-8447a4982f-h",
+        "amount_minor": 500056,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-56",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-56"
+      },
+      {
+        "account_id": "e02-8447a4982f-i",
+        "amount_minor": 500057,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-57",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-57"
+      },
+      {
+        "account_id": "e02-8447a4982f-j",
+        "amount_minor": 500058,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-58",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-58"
+      },
+      {
+        "account_id": "e02-8447a4982f-k",
+        "amount_minor": 500059,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-59",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-59"
+      },
+      {
+        "account_id": "e02-8447a4982f-l",
+        "amount_minor": 500060,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-60",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 5,
+        "transaction_id": "tx-e02-8447a4982f-60"
+      },
+      {
+        "account_id": "e02-8447a4982f-a",
+        "amount_minor": 500061,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-61",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-61"
+      },
+      {
+        "account_id": "e02-8447a4982f-b",
+        "amount_minor": 500062,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-62",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-62"
+      },
+      {
+        "account_id": "e02-8447a4982f-c",
+        "amount_minor": 500063,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-63",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-63"
+      },
+      {
+        "account_id": "e02-8447a4982f-d",
+        "amount_minor": 500064,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-64",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-64"
+      },
+      {
+        "account_id": "e02-8447a4982f-e",
+        "amount_minor": 500065,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-65",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-65"
+      },
+      {
+        "account_id": "e02-8447a4982f-f",
+        "amount_minor": 500066,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-66",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-66"
+      },
+      {
+        "account_id": "e02-8447a4982f-g",
+        "amount_minor": 500067,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-67",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-67"
+      },
+      {
+        "account_id": "e02-8447a4982f-h",
+        "amount_minor": 500068,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-68",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-68"
+      },
+      {
+        "account_id": "e02-8447a4982f-i",
+        "amount_minor": 500069,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-69",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-69"
+      },
+      {
+        "account_id": "e02-8447a4982f-j",
+        "amount_minor": 500070,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-70",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-70"
+      },
+      {
+        "account_id": "e02-8447a4982f-k",
+        "amount_minor": 500071,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-71",
+        "event_type": "withdrawal",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-71"
+      },
+      {
+        "account_id": "e02-8447a4982f-l",
+        "amount_minor": 500072,
+        "currency": "IRR",
+        "event_id": "e02-8447a4982f-72",
+        "event_type": "deposit",
+        "occurred_at": "2026-12-10T00:00:00Z",
+        "run_id": "e02-8447a4982f",
+        "schema_version": 1,
+        "sequence_no": 6,
+        "transaction_id": "tx-e02-8447a4982f-72"
+      }
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "Kafka keys match account",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "analytics exactly one result per expected event",
+    "status": "PASS",
+    "observed": [
+      "e02-8447a4982f-1",
+      "e02-8447a4982f-10",
+      "e02-8447a4982f-11",
+      "e02-8447a4982f-12",
+      "e02-8447a4982f-13",
+      "e02-8447a4982f-14",
+      "e02-8447a4982f-15",
+      "e02-8447a4982f-16",
+      "e02-8447a4982f-17",
+      "e02-8447a4982f-18",
+      "e02-8447a4982f-19",
+      "e02-8447a4982f-2",
+      "e02-8447a4982f-20",
+      "e02-8447a4982f-21",
+      "e02-8447a4982f-22",
+      "e02-8447a4982f-23",
+      "e02-8447a4982f-24",
+      "e02-8447a4982f-25",
+      "e02-8447a4982f-26",
+      "e02-8447a4982f-27",
+      "e02-8447a4982f-28",
+      "e02-8447a4982f-29",
+      "e02-8447a4982f-3",
+      "e02-8447a4982f-30",
+      "e02-8447a4982f-31",
+      "e02-8447a4982f-32",
+      "e02-8447a4982f-33",
+      "e02-8447a4982f-34",
+      "e02-8447a4982f-35",
+      "e02-8447a4982f-36",
+      "e02-8447a4982f-37",
+      "e02-8447a4982f-38",
+      "e02-8447a4982f-39",
+      "e02-8447a4982f-4",
+      "e02-8447a4982f-40",
+      "e02-8447a4982f-41",
+      "e02-8447a4982f-42",
+      "e02-8447a4982f-43",
+      "e02-8447a4982f-44",
+      "e02-8447a4982f-45",
+      "e02-8447a4982f-46",
+      "e02-8447a4982f-47",
+      "e02-8447a4982f-48",
+      "e02-8447a4982f-49",
+      "e02-8447a4982f-5",
+      "e02-8447a4982f-50",
+      "e02-8447a4982f-51",
+      "e02-8447a4982f-52",
+      "e02-8447a4982f-53",
+      "e02-8447a4982f-54",
+      "e02-8447a4982f-55",
+      "e02-8447a4982f-56",
+      "e02-8447a4982f-57",
+      "e02-8447a4982f-58",
+      "e02-8447a4982f-59",
+      "e02-8447a4982f-6",
+      "e02-8447a4982f-60",
+      "e02-8447a4982f-61",
+      "e02-8447a4982f-62",
+      "e02-8447a4982f-63",
+      "e02-8447a4982f-64",
+      "e02-8447a4982f-65",
+      "e02-8447a4982f-66",
+      "e02-8447a4982f-67",
+      "e02-8447a4982f-68",
+      "e02-8447a4982f-69",
+      "e02-8447a4982f-7",
+      "e02-8447a4982f-70",
+      "e02-8447a4982f-71",
+      "e02-8447a4982f-72",
+      "e02-8447a4982f-8",
+      "e02-8447a4982f-9"
+    ],
+    "expected": [
+      "e02-8447a4982f-1",
+      "e02-8447a4982f-10",
+      "e02-8447a4982f-11",
+      "e02-8447a4982f-12",
+      "e02-8447a4982f-13",
+      "e02-8447a4982f-14",
+      "e02-8447a4982f-15",
+      "e02-8447a4982f-16",
+      "e02-8447a4982f-17",
+      "e02-8447a4982f-18",
+      "e02-8447a4982f-19",
+      "e02-8447a4982f-2",
+      "e02-8447a4982f-20",
+      "e02-8447a4982f-21",
+      "e02-8447a4982f-22",
+      "e02-8447a4982f-23",
+      "e02-8447a4982f-24",
+      "e02-8447a4982f-25",
+      "e02-8447a4982f-26",
+      "e02-8447a4982f-27",
+      "e02-8447a4982f-28",
+      "e02-8447a4982f-29",
+      "e02-8447a4982f-3",
+      "e02-8447a4982f-30",
+      "e02-8447a4982f-31",
+      "e02-8447a4982f-32",
+      "e02-8447a4982f-33",
+      "e02-8447a4982f-34",
+      "e02-8447a4982f-35",
+      "e02-8447a4982f-36",
+      "e02-8447a4982f-37",
+      "e02-8447a4982f-38",
+      "e02-8447a4982f-39",
+      "e02-8447a4982f-4",
+      "e02-8447a4982f-40",
+      "e02-8447a4982f-41",
+      "e02-8447a4982f-42",
+      "e02-8447a4982f-43",
+      "e02-8447a4982f-44",
+      "e02-8447a4982f-45",
+      "e02-8447a4982f-46",
+      "e02-8447a4982f-47",
+      "e02-8447a4982f-48",
+      "e02-8447a4982f-49",
+      "e02-8447a4982f-5",
+      "e02-8447a4982f-50",
+      "e02-8447a4982f-51",
+      "e02-8447a4982f-52",
+      "e02-8447a4982f-53",
+      "e02-8447a4982f-54",
+      "e02-8447a4982f-55",
+      "e02-8447a4982f-56",
+      "e02-8447a4982f-57",
+      "e02-8447a4982f-58",
+      "e02-8447a4982f-59",
+      "e02-8447a4982f-6",
+      "e02-8447a4982f-60",
+      "e02-8447a4982f-61",
+      "e02-8447a4982f-62",
+      "e02-8447a4982f-63",
+      "e02-8447a4982f-64",
+      "e02-8447a4982f-65",
+      "e02-8447a4982f-66",
+      "e02-8447a4982f-67",
+      "e02-8447a4982f-68",
+      "e02-8447a4982f-69",
+      "e02-8447a4982f-7",
+      "e02-8447a4982f-70",
+      "e02-8447a4982f-71",
+      "e02-8447a4982f-72",
+      "e02-8447a4982f-8",
+      "e02-8447a4982f-9"
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "analytics offsets cover every ACK coordinate",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "analytics expected result values",
+    "status": "PASS",
+    "observed": [
+      [
+        "e02-8447a4982f-1",
+        -500001
+      ],
+      [
+        "e02-8447a4982f-10",
+        500010
+      ],
+      [
+        "e02-8447a4982f-11",
+        -500011
+      ],
+      [
+        "e02-8447a4982f-12",
+        500012
+      ],
+      [
+        "e02-8447a4982f-13",
+        -500013
+      ],
+      [
+        "e02-8447a4982f-14",
+        500014
+      ],
+      [
+        "e02-8447a4982f-15",
+        -500015
+      ],
+      [
+        "e02-8447a4982f-16",
+        500016
+      ],
+      [
+        "e02-8447a4982f-17",
+        -500017
+      ],
+      [
+        "e02-8447a4982f-18",
+        500018
+      ],
+      [
+        "e02-8447a4982f-19",
+        -500019
+      ],
+      [
+        "e02-8447a4982f-2",
+        500002
+      ],
+      [
+        "e02-8447a4982f-20",
+        500020
+      ],
+      [
+        "e02-8447a4982f-21",
+        -500021
+      ],
+      [
+        "e02-8447a4982f-22",
+        500022
+      ],
+      [
+        "e02-8447a4982f-23",
+        -500023
+      ],
+      [
+        "e02-8447a4982f-24",
+        500024
+      ],
+      [
+        "e02-8447a4982f-25",
+        -500025
+      ],
+      [
+        "e02-8447a4982f-26",
+        500026
+      ],
+      [
+        "e02-8447a4982f-27",
+        -500027
+      ],
+      [
+        "e02-8447a4982f-28",
+        500028
+      ],
+      [
+        "e02-8447a4982f-29",
+        -500029
+      ],
+      [
+        "e02-8447a4982f-3",
+        -500003
+      ],
+      [
+        "e02-8447a4982f-30",
+        500030
+      ],
+      [
+        "e02-8447a4982f-31",
+        -500031
+      ],
+      [
+        "e02-8447a4982f-32",
+        500032
+      ],
+      [
+        "e02-8447a4982f-33",
+        -500033
+      ],
+      [
+        "e02-8447a4982f-34",
+        500034
+      ],
+      [
+        "e02-8447a4982f-35",
+        -500035
+      ],
+      [
+        "e02-8447a4982f-36",
+        500036
+      ],
+      [
+        "e02-8447a4982f-37",
+        -500037
+      ],
+      [
+        "e02-8447a4982f-38",
+        500038
+      ],
+      [
+        "e02-8447a4982f-39",
+        -500039
+      ],
+      [
+        "e02-8447a4982f-4",
+        500004
+      ],
+      [
+        "e02-8447a4982f-40",
+        500040
+      ],
+      [
+        "e02-8447a4982f-41",
+        -500041
+      ],
+      [
+        "e02-8447a4982f-42",
+        500042
+      ],
+      [
+        "e02-8447a4982f-43",
+        -500043
+      ],
+      [
+        "e02-8447a4982f-44",
+        500044
+      ],
+      [
+        "e02-8447a4982f-45",
+        -500045
+      ],
+      [
+        "e02-8447a4982f-46",
+        500046
+      ],
+      [
+        "e02-8447a4982f-47",
+        -500047
+      ],
+      [
+        "e02-8447a4982f-48",
+        500048
+      ],
+      [
+        "e02-8447a4982f-49",
+        -500049
+      ],
+      [
+        "e02-8447a4982f-5",
+        -500005
+      ],
+      [
+        "e02-8447a4982f-50",
+        500050
+      ],
+      [
+        "e02-8447a4982f-51",
+        -500051
+      ],
+      [
+        "e02-8447a4982f-52",
+        500052
+      ],
+      [
+        "e02-8447a4982f-53",
+        -500053
+      ],
+      [
+        "e02-8447a4982f-54",
+        500054
+      ],
+      [
+        "e02-8447a4982f-55",
+        -500055
+      ],
+      [
+        "e02-8447a4982f-56",
+        500056
+      ],
+      [
+        "e02-8447a4982f-57",
+        -500057
+      ],
+      [
+        "e02-8447a4982f-58",
+        500058
+      ],
+      [
+        "e02-8447a4982f-59",
+        -500059
+      ],
+      [
+        "e02-8447a4982f-6",
+        500006
+      ],
+      [
+        "e02-8447a4982f-60",
+        500060
+      ],
+      [
+        "e02-8447a4982f-61",
+        -500061
+      ],
+      [
+        "e02-8447a4982f-62",
+        500062
+      ],
+      [
+        "e02-8447a4982f-63",
+        -500063
+      ],
+      [
+        "e02-8447a4982f-64",
+        500064
+      ],
+      [
+        "e02-8447a4982f-65",
+        -500065
+      ],
+      [
+        "e02-8447a4982f-66",
+        500066
+      ],
+      [
+        "e02-8447a4982f-67",
+        -500067
+      ],
+      [
+        "e02-8447a4982f-68",
+        500068
+      ],
+      [
+        "e02-8447a4982f-69",
+        -500069
+      ],
+      [
+        "e02-8447a4982f-7",
+        -500007
+      ],
+      [
+        "e02-8447a4982f-70",
+        500070
+      ],
+      [
+        "e02-8447a4982f-71",
+        -500071
+      ],
+      [
+        "e02-8447a4982f-72",
+        500072
+      ],
+      [
+        "e02-8447a4982f-8",
+        500008
+      ],
+      [
+        "e02-8447a4982f-9",
+        -500009
+      ]
+    ],
+    "expected": [
+      [
+        "e02-8447a4982f-1",
+        -500001
+      ],
+      [
+        "e02-8447a4982f-10",
+        500010
+      ],
+      [
+        "e02-8447a4982f-11",
+        -500011
+      ],
+      [
+        "e02-8447a4982f-12",
+        500012
+      ],
+      [
+        "e02-8447a4982f-13",
+        -500013
+      ],
+      [
+        "e02-8447a4982f-14",
+        500014
+      ],
+      [
+        "e02-8447a4982f-15",
+        -500015
+      ],
+      [
+        "e02-8447a4982f-16",
+        500016
+      ],
+      [
+        "e02-8447a4982f-17",
+        -500017
+      ],
+      [
+        "e02-8447a4982f-18",
+        500018
+      ],
+      [
+        "e02-8447a4982f-19",
+        -500019
+      ],
+      [
+        "e02-8447a4982f-2",
+        500002
+      ],
+      [
+        "e02-8447a4982f-20",
+        500020
+      ],
+      [
+        "e02-8447a4982f-21",
+        -500021
+      ],
+      [
+        "e02-8447a4982f-22",
+        500022
+      ],
+      [
+        "e02-8447a4982f-23",
+        -500023
+      ],
+      [
+        "e02-8447a4982f-24",
+        500024
+      ],
+      [
+        "e02-8447a4982f-25",
+        -500025
+      ],
+      [
+        "e02-8447a4982f-26",
+        500026
+      ],
+      [
+        "e02-8447a4982f-27",
+        -500027
+      ],
+      [
+        "e02-8447a4982f-28",
+        500028
+      ],
+      [
+        "e02-8447a4982f-29",
+        -500029
+      ],
+      [
+        "e02-8447a4982f-3",
+        -500003
+      ],
+      [
+        "e02-8447a4982f-30",
+        500030
+      ],
+      [
+        "e02-8447a4982f-31",
+        -500031
+      ],
+      [
+        "e02-8447a4982f-32",
+        500032
+      ],
+      [
+        "e02-8447a4982f-33",
+        -500033
+      ],
+      [
+        "e02-8447a4982f-34",
+        500034
+      ],
+      [
+        "e02-8447a4982f-35",
+        -500035
+      ],
+      [
+        "e02-8447a4982f-36",
+        500036
+      ],
+      [
+        "e02-8447a4982f-37",
+        -500037
+      ],
+      [
+        "e02-8447a4982f-38",
+        500038
+      ],
+      [
+        "e02-8447a4982f-39",
+        -500039
+      ],
+      [
+        "e02-8447a4982f-4",
+        500004
+      ],
+      [
+        "e02-8447a4982f-40",
+        500040
+      ],
+      [
+        "e02-8447a4982f-41",
+        -500041
+      ],
+      [
+        "e02-8447a4982f-42",
+        500042
+      ],
+      [
+        "e02-8447a4982f-43",
+        -500043
+      ],
+      [
+        "e02-8447a4982f-44",
+        500044
+      ],
+      [
+        "e02-8447a4982f-45",
+        -500045
+      ],
+      [
+        "e02-8447a4982f-46",
+        500046
+      ],
+      [
+        "e02-8447a4982f-47",
+        -500047
+      ],
+      [
+        "e02-8447a4982f-48",
+        500048
+      ],
+      [
+        "e02-8447a4982f-49",
+        -500049
+      ],
+      [
+        "e02-8447a4982f-5",
+        -500005
+      ],
+      [
+        "e02-8447a4982f-50",
+        500050
+      ],
+      [
+        "e02-8447a4982f-51",
+        -500051
+      ],
+      [
+        "e02-8447a4982f-52",
+        500052
+      ],
+      [
+        "e02-8447a4982f-53",
+        -500053
+      ],
+      [
+        "e02-8447a4982f-54",
+        500054
+      ],
+      [
+        "e02-8447a4982f-55",
+        -500055
+      ],
+      [
+        "e02-8447a4982f-56",
+        500056
+      ],
+      [
+        "e02-8447a4982f-57",
+        -500057
+      ],
+      [
+        "e02-8447a4982f-58",
+        500058
+      ],
+      [
+        "e02-8447a4982f-59",
+        -500059
+      ],
+      [
+        "e02-8447a4982f-6",
+        500006
+      ],
+      [
+        "e02-8447a4982f-60",
+        500060
+      ],
+      [
+        "e02-8447a4982f-61",
+        -500061
+      ],
+      [
+        "e02-8447a4982f-62",
+        500062
+      ],
+      [
+        "e02-8447a4982f-63",
+        -500063
+      ],
+      [
+        "e02-8447a4982f-64",
+        500064
+      ],
+      [
+        "e02-8447a4982f-65",
+        -500065
+      ],
+      [
+        "e02-8447a4982f-66",
+        500066
+      ],
+      [
+        "e02-8447a4982f-67",
+        -500067
+      ],
+      [
+        "e02-8447a4982f-68",
+        500068
+      ],
+      [
+        "e02-8447a4982f-69",
+        -500069
+      ],
+      [
+        "e02-8447a4982f-7",
+        -500007
+      ],
+      [
+        "e02-8447a4982f-70",
+        500070
+      ],
+      [
+        "e02-8447a4982f-71",
+        -500071
+      ],
+      [
+        "e02-8447a4982f-72",
+        500072
+      ],
+      [
+        "e02-8447a4982f-8",
+        500008
+      ],
+      [
+        "e02-8447a4982f-9",
+        -500009
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "fraud exactly one result per expected event",
+    "status": "PASS",
+    "observed": [
+      "e02-8447a4982f-1",
+      "e02-8447a4982f-10",
+      "e02-8447a4982f-11",
+      "e02-8447a4982f-12",
+      "e02-8447a4982f-13",
+      "e02-8447a4982f-14",
+      "e02-8447a4982f-15",
+      "e02-8447a4982f-16",
+      "e02-8447a4982f-17",
+      "e02-8447a4982f-18",
+      "e02-8447a4982f-19",
+      "e02-8447a4982f-2",
+      "e02-8447a4982f-20",
+      "e02-8447a4982f-21",
+      "e02-8447a4982f-22",
+      "e02-8447a4982f-23",
+      "e02-8447a4982f-24",
+      "e02-8447a4982f-25",
+      "e02-8447a4982f-26",
+      "e02-8447a4982f-27",
+      "e02-8447a4982f-28",
+      "e02-8447a4982f-29",
+      "e02-8447a4982f-3",
+      "e02-8447a4982f-30",
+      "e02-8447a4982f-31",
+      "e02-8447a4982f-32",
+      "e02-8447a4982f-33",
+      "e02-8447a4982f-34",
+      "e02-8447a4982f-35",
+      "e02-8447a4982f-36",
+      "e02-8447a4982f-37",
+      "e02-8447a4982f-38",
+      "e02-8447a4982f-39",
+      "e02-8447a4982f-4",
+      "e02-8447a4982f-40",
+      "e02-8447a4982f-41",
+      "e02-8447a4982f-42",
+      "e02-8447a4982f-43",
+      "e02-8447a4982f-44",
+      "e02-8447a4982f-45",
+      "e02-8447a4982f-46",
+      "e02-8447a4982f-47",
+      "e02-8447a4982f-48",
+      "e02-8447a4982f-49",
+      "e02-8447a4982f-5",
+      "e02-8447a4982f-50",
+      "e02-8447a4982f-51",
+      "e02-8447a4982f-52",
+      "e02-8447a4982f-53",
+      "e02-8447a4982f-54",
+      "e02-8447a4982f-55",
+      "e02-8447a4982f-56",
+      "e02-8447a4982f-57",
+      "e02-8447a4982f-58",
+      "e02-8447a4982f-59",
+      "e02-8447a4982f-6",
+      "e02-8447a4982f-60",
+      "e02-8447a4982f-61",
+      "e02-8447a4982f-62",
+      "e02-8447a4982f-63",
+      "e02-8447a4982f-64",
+      "e02-8447a4982f-65",
+      "e02-8447a4982f-66",
+      "e02-8447a4982f-67",
+      "e02-8447a4982f-68",
+      "e02-8447a4982f-69",
+      "e02-8447a4982f-7",
+      "e02-8447a4982f-70",
+      "e02-8447a4982f-71",
+      "e02-8447a4982f-72",
+      "e02-8447a4982f-8",
+      "e02-8447a4982f-9"
+    ],
+    "expected": [
+      "e02-8447a4982f-1",
+      "e02-8447a4982f-10",
+      "e02-8447a4982f-11",
+      "e02-8447a4982f-12",
+      "e02-8447a4982f-13",
+      "e02-8447a4982f-14",
+      "e02-8447a4982f-15",
+      "e02-8447a4982f-16",
+      "e02-8447a4982f-17",
+      "e02-8447a4982f-18",
+      "e02-8447a4982f-19",
+      "e02-8447a4982f-2",
+      "e02-8447a4982f-20",
+      "e02-8447a4982f-21",
+      "e02-8447a4982f-22",
+      "e02-8447a4982f-23",
+      "e02-8447a4982f-24",
+      "e02-8447a4982f-25",
+      "e02-8447a4982f-26",
+      "e02-8447a4982f-27",
+      "e02-8447a4982f-28",
+      "e02-8447a4982f-29",
+      "e02-8447a4982f-3",
+      "e02-8447a4982f-30",
+      "e02-8447a4982f-31",
+      "e02-8447a4982f-32",
+      "e02-8447a4982f-33",
+      "e02-8447a4982f-34",
+      "e02-8447a4982f-35",
+      "e02-8447a4982f-36",
+      "e02-8447a4982f-37",
+      "e02-8447a4982f-38",
+      "e02-8447a4982f-39",
+      "e02-8447a4982f-4",
+      "e02-8447a4982f-40",
+      "e02-8447a4982f-41",
+      "e02-8447a4982f-42",
+      "e02-8447a4982f-43",
+      "e02-8447a4982f-44",
+      "e02-8447a4982f-45",
+      "e02-8447a4982f-46",
+      "e02-8447a4982f-47",
+      "e02-8447a4982f-48",
+      "e02-8447a4982f-49",
+      "e02-8447a4982f-5",
+      "e02-8447a4982f-50",
+      "e02-8447a4982f-51",
+      "e02-8447a4982f-52",
+      "e02-8447a4982f-53",
+      "e02-8447a4982f-54",
+      "e02-8447a4982f-55",
+      "e02-8447a4982f-56",
+      "e02-8447a4982f-57",
+      "e02-8447a4982f-58",
+      "e02-8447a4982f-59",
+      "e02-8447a4982f-6",
+      "e02-8447a4982f-60",
+      "e02-8447a4982f-61",
+      "e02-8447a4982f-62",
+      "e02-8447a4982f-63",
+      "e02-8447a4982f-64",
+      "e02-8447a4982f-65",
+      "e02-8447a4982f-66",
+      "e02-8447a4982f-67",
+      "e02-8447a4982f-68",
+      "e02-8447a4982f-69",
+      "e02-8447a4982f-7",
+      "e02-8447a4982f-70",
+      "e02-8447a4982f-71",
+      "e02-8447a4982f-72",
+      "e02-8447a4982f-8",
+      "e02-8447a4982f-9"
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "fraud offsets cover every ACK coordinate",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "fraud expected result values",
+    "status": "PASS",
+    "observed": [
+      [
+        "e02-8447a4982f-1",
+        true
+      ],
+      [
+        "e02-8447a4982f-10",
+        false
+      ],
+      [
+        "e02-8447a4982f-11",
+        true
+      ],
+      [
+        "e02-8447a4982f-12",
+        false
+      ],
+      [
+        "e02-8447a4982f-13",
+        true
+      ],
+      [
+        "e02-8447a4982f-14",
+        false
+      ],
+      [
+        "e02-8447a4982f-15",
+        true
+      ],
+      [
+        "e02-8447a4982f-16",
+        false
+      ],
+      [
+        "e02-8447a4982f-17",
+        true
+      ],
+      [
+        "e02-8447a4982f-18",
+        false
+      ],
+      [
+        "e02-8447a4982f-19",
+        true
+      ],
+      [
+        "e02-8447a4982f-2",
+        false
+      ],
+      [
+        "e02-8447a4982f-20",
+        false
+      ],
+      [
+        "e02-8447a4982f-21",
+        true
+      ],
+      [
+        "e02-8447a4982f-22",
+        false
+      ],
+      [
+        "e02-8447a4982f-23",
+        true
+      ],
+      [
+        "e02-8447a4982f-24",
+        false
+      ],
+      [
+        "e02-8447a4982f-25",
+        true
+      ],
+      [
+        "e02-8447a4982f-26",
+        false
+      ],
+      [
+        "e02-8447a4982f-27",
+        true
+      ],
+      [
+        "e02-8447a4982f-28",
+        false
+      ],
+      [
+        "e02-8447a4982f-29",
+        true
+      ],
+      [
+        "e02-8447a4982f-3",
+        true
+      ],
+      [
+        "e02-8447a4982f-30",
+        false
+      ],
+      [
+        "e02-8447a4982f-31",
+        true
+      ],
+      [
+        "e02-8447a4982f-32",
+        false
+      ],
+      [
+        "e02-8447a4982f-33",
+        true
+      ],
+      [
+        "e02-8447a4982f-34",
+        false
+      ],
+      [
+        "e02-8447a4982f-35",
+        true
+      ],
+      [
+        "e02-8447a4982f-36",
+        false
+      ],
+      [
+        "e02-8447a4982f-37",
+        true
+      ],
+      [
+        "e02-8447a4982f-38",
+        false
+      ],
+      [
+        "e02-8447a4982f-39",
+        true
+      ],
+      [
+        "e02-8447a4982f-4",
+        false
+      ],
+      [
+        "e02-8447a4982f-40",
+        false
+      ],
+      [
+        "e02-8447a4982f-41",
+        true
+      ],
+      [
+        "e02-8447a4982f-42",
+        false
+      ],
+      [
+        "e02-8447a4982f-43",
+        true
+      ],
+      [
+        "e02-8447a4982f-44",
+        false
+      ],
+      [
+        "e02-8447a4982f-45",
+        true
+      ],
+      [
+        "e02-8447a4982f-46",
+        false
+      ],
+      [
+        "e02-8447a4982f-47",
+        true
+      ],
+      [
+        "e02-8447a4982f-48",
+        false
+      ],
+      [
+        "e02-8447a4982f-49",
+        true
+      ],
+      [
+        "e02-8447a4982f-5",
+        true
+      ],
+      [
+        "e02-8447a4982f-50",
+        false
+      ],
+      [
+        "e02-8447a4982f-51",
+        true
+      ],
+      [
+        "e02-8447a4982f-52",
+        false
+      ],
+      [
+        "e02-8447a4982f-53",
+        true
+      ],
+      [
+        "e02-8447a4982f-54",
+        false
+      ],
+      [
+        "e02-8447a4982f-55",
+        true
+      ],
+      [
+        "e02-8447a4982f-56",
+        false
+      ],
+      [
+        "e02-8447a4982f-57",
+        true
+      ],
+      [
+        "e02-8447a4982f-58",
+        false
+      ],
+      [
+        "e02-8447a4982f-59",
+        true
+      ],
+      [
+        "e02-8447a4982f-6",
+        false
+      ],
+      [
+        "e02-8447a4982f-60",
+        false
+      ],
+      [
+        "e02-8447a4982f-61",
+        true
+      ],
+      [
+        "e02-8447a4982f-62",
+        false
+      ],
+      [
+        "e02-8447a4982f-63",
+        true
+      ],
+      [
+        "e02-8447a4982f-64",
+        false
+      ],
+      [
+        "e02-8447a4982f-65",
+        true
+      ],
+      [
+        "e02-8447a4982f-66",
+        false
+      ],
+      [
+        "e02-8447a4982f-67",
+        true
+      ],
+      [
+        "e02-8447a4982f-68",
+        false
+      ],
+      [
+        "e02-8447a4982f-69",
+        true
+      ],
+      [
+        "e02-8447a4982f-7",
+        true
+      ],
+      [
+        "e02-8447a4982f-70",
+        false
+      ],
+      [
+        "e02-8447a4982f-71",
+        true
+      ],
+      [
+        "e02-8447a4982f-72",
+        false
+      ],
+      [
+        "e02-8447a4982f-8",
+        false
+      ],
+      [
+        "e02-8447a4982f-9",
+        true
+      ]
+    ],
+    "expected": [
+      [
+        "e02-8447a4982f-1",
+        true
+      ],
+      [
+        "e02-8447a4982f-10",
+        false
+      ],
+      [
+        "e02-8447a4982f-11",
+        true
+      ],
+      [
+        "e02-8447a4982f-12",
+        false
+      ],
+      [
+        "e02-8447a4982f-13",
+        true
+      ],
+      [
+        "e02-8447a4982f-14",
+        false
+      ],
+      [
+        "e02-8447a4982f-15",
+        true
+      ],
+      [
+        "e02-8447a4982f-16",
+        false
+      ],
+      [
+        "e02-8447a4982f-17",
+        true
+      ],
+      [
+        "e02-8447a4982f-18",
+        false
+      ],
+      [
+        "e02-8447a4982f-19",
+        true
+      ],
+      [
+        "e02-8447a4982f-2",
+        false
+      ],
+      [
+        "e02-8447a4982f-20",
+        false
+      ],
+      [
+        "e02-8447a4982f-21",
+        true
+      ],
+      [
+        "e02-8447a4982f-22",
+        false
+      ],
+      [
+        "e02-8447a4982f-23",
+        true
+      ],
+      [
+        "e02-8447a4982f-24",
+        false
+      ],
+      [
+        "e02-8447a4982f-25",
+        true
+      ],
+      [
+        "e02-8447a4982f-26",
+        false
+      ],
+      [
+        "e02-8447a4982f-27",
+        true
+      ],
+      [
+        "e02-8447a4982f-28",
+        false
+      ],
+      [
+        "e02-8447a4982f-29",
+        true
+      ],
+      [
+        "e02-8447a4982f-3",
+        true
+      ],
+      [
+        "e02-8447a4982f-30",
+        false
+      ],
+      [
+        "e02-8447a4982f-31",
+        true
+      ],
+      [
+        "e02-8447a4982f-32",
+        false
+      ],
+      [
+        "e02-8447a4982f-33",
+        true
+      ],
+      [
+        "e02-8447a4982f-34",
+        false
+      ],
+      [
+        "e02-8447a4982f-35",
+        true
+      ],
+      [
+        "e02-8447a4982f-36",
+        false
+      ],
+      [
+        "e02-8447a4982f-37",
+        true
+      ],
+      [
+        "e02-8447a4982f-38",
+        false
+      ],
+      [
+        "e02-8447a4982f-39",
+        true
+      ],
+      [
+        "e02-8447a4982f-4",
+        false
+      ],
+      [
+        "e02-8447a4982f-40",
+        false
+      ],
+      [
+        "e02-8447a4982f-41",
+        true
+      ],
+      [
+        "e02-8447a4982f-42",
+        false
+      ],
+      [
+        "e02-8447a4982f-43",
+        true
+      ],
+      [
+        "e02-8447a4982f-44",
+        false
+      ],
+      [
+        "e02-8447a4982f-45",
+        true
+      ],
+      [
+        "e02-8447a4982f-46",
+        false
+      ],
+      [
+        "e02-8447a4982f-47",
+        true
+      ],
+      [
+        "e02-8447a4982f-48",
+        false
+      ],
+      [
+        "e02-8447a4982f-49",
+        true
+      ],
+      [
+        "e02-8447a4982f-5",
+        true
+      ],
+      [
+        "e02-8447a4982f-50",
+        false
+      ],
+      [
+        "e02-8447a4982f-51",
+        true
+      ],
+      [
+        "e02-8447a4982f-52",
+        false
+      ],
+      [
+        "e02-8447a4982f-53",
+        true
+      ],
+      [
+        "e02-8447a4982f-54",
+        false
+      ],
+      [
+        "e02-8447a4982f-55",
+        true
+      ],
+      [
+        "e02-8447a4982f-56",
+        false
+      ],
+      [
+        "e02-8447a4982f-57",
+        true
+      ],
+      [
+        "e02-8447a4982f-58",
+        false
+      ],
+      [
+        "e02-8447a4982f-59",
+        true
+      ],
+      [
+        "e02-8447a4982f-6",
+        false
+      ],
+      [
+        "e02-8447a4982f-60",
+        false
+      ],
+      [
+        "e02-8447a4982f-61",
+        true
+      ],
+      [
+        "e02-8447a4982f-62",
+        false
+      ],
+      [
+        "e02-8447a4982f-63",
+        true
+      ],
+      [
+        "e02-8447a4982f-64",
+        false
+      ],
+      [
+        "e02-8447a4982f-65",
+        true
+      ],
+      [
+        "e02-8447a4982f-66",
+        false
+      ],
+      [
+        "e02-8447a4982f-67",
+        true
+      ],
+      [
+        "e02-8447a4982f-68",
+        false
+      ],
+      [
+        "e02-8447a4982f-69",
+        true
+      ],
+      [
+        "e02-8447a4982f-7",
+        true
+      ],
+      [
+        "e02-8447a4982f-70",
+        false
+      ],
+      [
+        "e02-8447a4982f-71",
+        true
+      ],
+      [
+        "e02-8447a4982f-72",
+        false
+      ],
+      [
+        "e02-8447a4982f-8",
+        false
+      ],
+      [
+        "e02-8447a4982f-9",
+        true
+      ]
+    ],
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "analytics persisted balance and event counts",
+    "status": "PASS",
+    "observed": {
+      "e02-8447a4982f-a": [
+        -3000186,
+        6
+      ],
+      "e02-8447a4982f-b": [
+        3000192,
+        6
+      ],
+      "e02-8447a4982f-c": [
+        -3000198,
+        6
+      ],
+      "e02-8447a4982f-d": [
+        3000204,
+        6
+      ],
+      "e02-8447a4982f-e": [
+        -3000210,
+        6
+      ],
+      "e02-8447a4982f-f": [
+        3000216,
+        6
+      ],
+      "e02-8447a4982f-g": [
+        -3000222,
+        6
+      ],
+      "e02-8447a4982f-h": [
+        3000228,
+        6
+      ],
+      "e02-8447a4982f-i": [
+        -3000234,
+        6
+      ],
+      "e02-8447a4982f-j": [
+        3000240,
+        6
+      ],
+      "e02-8447a4982f-k": [
+        -3000246,
+        6
+      ],
+      "e02-8447a4982f-l": [
+        3000252,
+        6
+      ]
+    },
+    "expected": {
+      "e02-8447a4982f-a": [
+        -3000186,
+        6
+      ],
+      "e02-8447a4982f-b": [
+        3000192,
+        6
+      ],
+      "e02-8447a4982f-c": [
+        -3000198,
+        6
+      ],
+      "e02-8447a4982f-d": [
+        3000204,
+        6
+      ],
+      "e02-8447a4982f-e": [
+        -3000210,
+        6
+      ],
+      "e02-8447a4982f-f": [
+        3000216,
+        6
+      ],
+      "e02-8447a4982f-g": [
+        -3000222,
+        6
+      ],
+      "e02-8447a4982f-h": [
+        3000228,
+        6
+      ],
+      "e02-8447a4982f-i": [
+        -3000234,
+        6
+      ],
+      "e02-8447a4982f-j": [
+        3000240,
+        6
+      ],
+      "e02-8447a4982f-k": [
+        -3000246,
+        6
+      ],
+      "e02-8447a4982f-l": [
+        3000252,
+        6
+      ]
+    },
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "victim removed; partition reassigned",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  },
+  {
+    "name": "different instance advances failed partition after fault",
+    "status": "PASS",
+    "observed": true,
+    "expected": true,
+    "evidence": [
+      "observations.json"
+    ]
+  }
+]
