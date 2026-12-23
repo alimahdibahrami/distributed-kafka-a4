@@ -1,0 +1,9 @@
+*
+!requirements.txt
+!source/
+!source/**
+!database/
+!database/**
+!docker/
+!docker/Dockerfile
+**/__pycache__

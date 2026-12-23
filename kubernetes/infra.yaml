@@ -1,0 +1,166 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: a4-settings
+data:
+  A4_BOOTSTRAP: kafka:9092
+  A4_TOPIC: financial.transactions.v1
+  A4_GROUP_PREFIX: a4
+  A4_PARTITIONS: '3'
+  A4_RF: '1'
+  A4_MIN_ISR: '1'
+  KAFKA_CLUSTER_SIZE: '1'
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: kafka
+spec:
+  selector:
+    app: kafka
+  ports:
+  - port: 9092
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: kafka-peer
+spec:
+  selector:
+    app: kafka
+  ports:
+  - port: 9092
+  clusterIP: None
+  publishNotReadyAddresses: true
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: kafka
+spec:
+  serviceName: kafka-peer
+  replicas: 1
+  podManagementPolicy: Parallel
+  selector:
+    matchLabels: &id001
+      app: kafka
+  template:
+    metadata:
+      labels: *id001
+    spec:
+      containers:
+      - name: kafka
+        image: apache/kafka:4.1.1
+        command:
+        - /bin/bash
+        - /etc/a4/kafka-start.sh
+        envFrom:
+        - configMapRef:
+            name: a4-settings
+        env:
+        - name: KAFKA_HEAP_OPTS
+          value: -Xms256m -Xmx512m
+        ports:
+        - containerPort: 9092
+        - containerPort: 9093
+        volumeMounts:
+        - name: data
+          mountPath: /var/lib/kafka/data
+        - name: kafka-start
+          mountPath: /etc/a4
+          readOnly: true
+        resources:
+          requests:
+            memory: 512Mi
+            cpu: 200m
+          limits:
+            memory: 960Mi
+        readinessProbe:
+          tcpSocket:
+            port: 9092
+          periodSeconds: 3
+      securityContext:
+        fsGroup: 1000
+      volumes:
+      - name: kafka-start
+        configMap:
+          name: a4-kafka-start
+  volumeClaimTemplates:
+  - metadata:
+      name: data
+    spec:
+      accessModes:
+      - ReadWriteOnce
+      resources:
+        requests:
+          storage: 2Gi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: postgres
+spec:
+  selector:
+    app: postgres
+  ports:
+  - port: 5432
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: postgres
+spec:
+  serviceName: postgres
+  replicas: 1
+  podManagementPolicy: Parallel
+  selector:
+    matchLabels: &id001
+      app: postgres
+  template:
+    metadata:
+      labels: *id001
+    spec:
+      containers:
+      - name: postgres
+        image: postgres:16.11-bookworm
+        env:
+        - name: POSTGRES_DB
+          value: finance
+        - name: POSTGRES_USER
+          value: finance
+        - name: PGDATA
+          value: /var/lib/postgresql/data/pgdata
+        - name: POSTGRES_PASSWORD
+          valueFrom:
+            secretKeyRef:
+              name: a4-db
+              key: password
+        volumeMounts:
+        - name: data
+          mountPath: /var/lib/postgresql/data
+        resources:
+          requests:
+            memory: 128Mi
+            cpu: 100m
+          limits:
+            memory: 512Mi
+        readinessProbe:
+          exec:
+            command:
+            - pg_isready
+            - -h
+            - 127.0.0.1
+            - -U
+            - finance
+            - -d
+            - finance
+          periodSeconds: 3
+  volumeClaimTemplates:
+  - metadata:
+      name: data
+    spec:
+      accessModes:
+      - ReadWriteOnce
+      resources:
+        requests:
+          storage: 2Gi

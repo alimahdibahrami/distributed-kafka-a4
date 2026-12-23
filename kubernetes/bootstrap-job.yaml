@@ -1,0 +1,25 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: a4-BOOTSTRAP_ACTION
+spec:
+  backoffLimit: 3
+  activeDeadlineSeconds: 150
+  template:
+    spec:
+      automountServiceAccountToken: false
+      restartPolicy: Never
+      containers:
+        - name: bootstrap
+          image: "BOOTSTRAP_IMAGE"
+          imagePullPolicy: IfNotPresent
+          args: ["BOOTSTRAP_ACTION"]
+          envFrom:
+            - configMapRef:
+                name: a4-settings
+          env:
+            - name: A4_DATABASE_URL
+              valueFrom:
+                secretKeyRef:
+                  name: a4-db
+                  key: dsn
